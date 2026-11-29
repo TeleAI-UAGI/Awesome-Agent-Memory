@@ -1146,6 +1146,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://docs.memoryrouter.ai)]
    _Hosted memory vault that ChatGPT, Claude and other MCP clients search and write through tools; hooks recall and capture each Claude Code or Codex turn._
 
+-  [Alter Ego](https://cloudalterego.cafeboon.com)
+   [[docs](https://cloudalterego.cafeboon.com/docs.html)]
+   _Hosted MCP connector giving Claude, ChatGPT and Gemini chats one memory: rules, profile and per-context journals kept as plain files in the user's cloud storage._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
