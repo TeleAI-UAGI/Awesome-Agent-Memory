@@ -1807,6 +1807,11 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[Reconsolidatable Streaming 3D Reconstruction](https://github.com/Robbyant/lingbot-map-v2/blob/main/docs/lingbot-map-v2_paper.pdf)** (LingBot-Map 2.0)
+    [[code](https://github.com/Robbyant/lingbot-map-v2)]
+    [[proj](https://technology.robbyant.com/lingbot-map-v2)]
+    [[model](https://huggingface.co/collections/robbyant/lingbot-map-v2)]
+
 - **[Honeycomb: Constant-Size Scene Memory Representation for Video World Models](https://arxiv.org/abs/2609.37690)**
     [[code](https://github.com/kaichen-z/HoneyComb)]
     [[proj](https://jackswl.github.io/honeycomb/)]
