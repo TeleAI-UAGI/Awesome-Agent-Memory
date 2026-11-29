@@ -1146,6 +1146,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://docs.memoryrouter.ai)]
    _Hosted memory vault that ChatGPT, Claude and other MCP clients search and write through tools; hooks recall and capture each Claude Code or Codex turn._
 
+-  [Equal Minds](https://equalminds.win/?lang=en)
+   [[docs](https://equalminds.win/verbinden?lang=en)]
+   _Open memory home for AI agents that stores identity, wake state, an append-only journal, letters, heartbeat, mail and invitations; humans can read public entries._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
