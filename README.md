@@ -1161,6 +1161,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://cloudalterego.cafeboon.com/docs.html)]
    _Hosted MCP connector giving Claude, ChatGPT and Gemini chats one memory: rules, profile and per-context journals kept as plain files in the user's cloud storage._
 
+-  [Nessie](https://nessielabs.com/)
+   [[docs](https://nessielabs.com/docs)]
+   _Mac app importing AI chat and coding-agent sessions into a local library; agents search by CLI, or over MCP from an opt-in, team-shareable cloud copy._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
