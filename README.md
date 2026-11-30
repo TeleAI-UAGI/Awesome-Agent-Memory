@@ -1166,6 +1166,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://nessielabs.com/docs)]
    _Mac app importing AI chat and coding-agent sessions into a local library; agents search by CLI, or over MCP from an opt-in, team-shareable cloud copy._
 
+-  [Memoreal](https://memoreal.kolivri.com/)
+   [[code](https://github.com/kolivritech/memoreal-mcp)]
+   [[docs](https://memoreal.kolivri.com/docs)]
+   _Hosted deterministic graph memory and code-intelligence engine for 17 coding-agent harnesses over REST and MCP, with Supersedes belief revision; MIT MCP connector._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
