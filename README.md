@@ -1171,6 +1171,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://memoreal.kolivri.com/docs)]
    _Hosted graph memory and code-symbol index for coding agents over REST and MCP: no-LLM writes, BM25-based recall, Supersedes edges suppressing outdated facts; MIT MCP connector._
 
+-  [MIND](https://www.m-i-n-d.ai/)
+   [[code](https://github.com/theastraway/mind-mcp-server)]
+   [[docs](https://www.m-i-n-d.ai/mcp.html)]
+   _Hosted personal knowledge-graph memory for AI agents; MIT MCP server and remote OAuth MCP endpoint share one memory across Claude, Cursor and other clients._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
