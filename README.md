@@ -743,10 +743,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/RAKKUNN/vicem)]
       _Zero-dependency session handoff between coding agents: transcripts become salience-ranked `.vicem/BATON.md` briefings; skeletonized function bodies are restored on demand from a SHA-256-checked ledger over MCP._
 
-108. **[QuoteMem](https://github.com/edsml-jz2321/QuoteMem)**
-      ![Star](https://img.shields.io/github/stars/edsml-jz2321/QuoteMem.svg?style=social&label=Star)
-      [[code](https://github.com/edsml-jz2321/QuoteMem)]
-      [[docs](https://github.com/edsml-jz2321/QuoteMem/blob/main/docs/README.md)]
+108. **[QuoteMem](https://github.com/QuoteMem/QuoteMem)**
+      ![Star](https://img.shields.io/github/stars/QuoteMem/QuoteMem.svg?style=social&label=Star)
+      [[code](https://github.com/QuoteMem/QuoteMem)]
+      [[docs](https://github.com/QuoteMem/QuoteMem/blob/main/docs/README.md)]
       _Agent memory service: each memory quotes its source by byte range, updates keep old versions, forgets with tombstones; #23, Agent Memory Leaderboard (industry textual, 2026-11)._
 
 109. **[kgai](https://kgai.dev)**
