@@ -44,6 +44,7 @@
 <details open>
   <summary>📰 <b>In the News</b></summary>
 
+- 📰 [[Stanford Hazy Research (2026-11-25)] Plato's Key: a rotation and one global scale, fit in closed form, let one LLM use another's factual-recall keys and recover some "dark memories", facts a model stores but fails to recall](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
 - 📰 [[Anthropic (2026-11-06)] The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory)
 - 📰 [[Meta (2026-10-12)] Muse Wonder introduces "Active Memory": carrying context about the user across conversations and actively retrieving the details relevant to the task at hand](https://research.meta.ai/blog/muse-wonder)
 - 📰 [[AI Weekly (2026-10-09)] Memento 3 Posts 100.0 RHAE on ARC-AGI-3 With Frozen LLM Rulebook](https://aiweekly.co/alerts/memento-3-posts-1000-rhae-on-arc-agi-3-with-frozen-llm-rulebook)
