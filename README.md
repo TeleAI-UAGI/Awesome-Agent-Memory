@@ -1344,6 +1344,9 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 - **[Cost and Accuracy of Long-Term Memory in Distributed Multi-Agent Systems Based on Large Language Models](https://arxiv.org/abs/2601.07978)**
     [[code](https://github.com/wolffbe/dmas-memory)]
 
+- [MemoryTax: The Bitter Lesson of Agent Memory](https://arxiv.org/abs/2610.29823)
+    [[proj](https://zedongpeng.com/memorytax/)]
+
 #### 🗓️ 2025
 
 - **[Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs](https://arxiv.org/abs/2510.27246)**
@@ -2343,6 +2346,8 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 ## 📰 Articles
 
 #### 🗓️ 2026
+
+- [The Bitter Lesson for Agent Memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
 
 - [One Brain, Many Agents: A Reviewed Memory Shared by Claude Code and Codex](https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html)
 
