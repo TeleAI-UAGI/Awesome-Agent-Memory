@@ -1183,6 +1183,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://www.m-i-n-d.ai/mcp.html)]
    _Hosted personal knowledge-graph memory for AI agents; MIT MCP server and remote OAuth MCP endpoint share one memory across Claude, Cursor and other clients._
 
+-  [Semurg](https://one.semurg.io/)
+   [[code](https://github.com/One-Semurg/semurg-mcp)]
+   [[docs](https://one.semurg.io/agents)]
+   _Memory for agents over MCP: knowledge graph, vector search and graph RAG; answers cite their source; self-hosted Linux node or hosted cloud; Apache-2.0 agent plugins._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
