@@ -1188,7 +1188,7 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://one.semurg.io/agents)]
    _Memory for agents over MCP: knowledge graph, vector search and graph RAG; answers cite their source; self-hosted Linux node or hosted cloud; Apache-2.0 agent plugins._
 
-   -  [Minetique](https://minetique.com/)
+-  [Minetique](https://minetique.com/)
    [[source-available](https://github.com/99ways-io/minetique)]
    [[license](https://github.com/99ways-io/minetique/blob/main/LICENSE)]
    _Git knowledge base that Claude Code and Codex read before each task; records what made a confirmed result right, with source and evidence per lesson._
