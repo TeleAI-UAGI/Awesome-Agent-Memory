@@ -1091,12 +1091,6 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://github.com/wendelxia/marvnor/blob/main/PUBLIC_EVALUATION_API.md)]
    _Hosted structured memory API for AI agents, with answers grounded in stored records, conflict detection, in-place correction, and targeted deletion._
 
--  [brethof-brain](https://brethof.ai/brain/)
-   [[source-available](https://github.com/BrethofAI/brethof-brain-client)]
-   [[license](https://github.com/BrethofAI/brethof-brain-client/blob/main/LICENSE)]
-   [[docs](https://brethof.ai/brain/docs/)]
-   _Memory for 20 coding-agent harnesses via hooks: session-start brief, per-prompt recall, archived turns, decisions with date and reason; local or hosted store, vendor-side processing._
-
 -  [MemorySync](https://memorysync.io/)
    [[docs](https://docs.memorysync.io/)]
    _Hosted memory API for AI apps: stores, searches and deletes memories per end user via REST, Python and Node.js SDKs, or remote MCP server._
@@ -1226,6 +1220,9 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 -  agent-memory-doctor ❄️ Inactive (repository removed; `github.com/chenhz01/agent-memory-doctor` returns 404; last checked 2026-11)
    _Boot-time integrity checker for agent memory files and SQLite session stores: fingerprint and hash checks, size and freshness limits, archive verification; CLI and GitHub Action._
+
+-  brethof-brain ❄️ Inactive (repository removed; `github.com/BrethofAI/brethof-brain-client` returns 404, and the vendor [announces Brethof Keel](https://brethof.ai/keel/) as its replacement; last checked 2026-12)
+   _Memory for 20 coding-agent harnesses via hooks: session-start brief, per-prompt recall, archived turns, decisions with date and reason; local or hosted store, vendor-side processing._
 
 ---
 
