@@ -953,6 +953,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/OrionArchitekton/orion-handoff)]
       _Local CLI store for task handoffs between agent sessions: immutable revisions, conflicts instead of overwrites, and pickup that marks context past a time window stale._
 
+147. **[Wengu](https://github.com/tanbopiao/wengu)**
+      ![Star](https://img.shields.io/github/stars/tanbopiao/wengu.svg?style=social&label=Star)
+      [[code](https://github.com/tanbopiao/wengu)]
+      _Cross-session persistent memory for agents: a pure-stdlib Python package storing observations as per-project JSONL, with keyword recall, a CLI and a stdio MCP server._
+
 </details>
 
 ### Closed-Source
