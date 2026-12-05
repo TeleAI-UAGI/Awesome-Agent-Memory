@@ -138,11 +138,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
         [[paper](https://arxiv.org/abs/2601.06037)]
         _API-compatible high-performance drop-in replacement for Mem0 (`import telemem as mem0`); listed as an unranked sub-item of Mem0 per the drop-in replacement convention. Maintainer-affiliated._
 
-3. **[Hindsight](https://hindsight.vectorize.io/)**
-     ![Star](https://img.shields.io/github/stars/vectorize-io/hindsight.svg?style=social&label=Star)
-     [[code](https://github.com/vectorize-io/hindsight)]
+3. **[Hindsight](https://hindsight.ai/oss/)**
+     ![Star](https://img.shields.io/github/stars/hindsightai/hindsight.svg?style=social&label=Star)
+     [[code](https://github.com/hindsightai/hindsight)]
      [[paper](https://arxiv.org/abs/2512.12818)]
-     [[blog](https://hindsight.vectorize.io/blog)]
+     [[blog](https://hindsight.ai/oss/blog)]
       _Agent memory layer that learns from interaction feedback to improve recall over time._
 
 4. **[OpenViking](https://openviking.ai/)**
@@ -368,8 +368,8 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       _Git-based distributed swarm memory; agents share lessons across nodes via GitHub Issues._
 
 41. **[Wenlan](https://wenlan.app/)**
-      ![Star](https://img.shields.io/github/stars/7xuanlu/wenlan.svg?style=social&label=Star)
-      [[code](https://github.com/7xuanlu/wenlan)]
+      ![Star](https://img.shields.io/github/stars/wenlan-app/wenlan.svg?style=social&label=Star)
+      [[code](https://github.com/wenlan-app/wenlan)]
       [[docs](https://wenlan.app/docs)]
       _Local-first AI knowledge base and LLM wiki that distills agent work into source-cited pages and serves them to MCP clients._
 
@@ -615,10 +615,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/renezander030/agentic-task-system)]
       _Agent-native context layer over your existing task app (TickTick; Notion/Obsidian planned), exposing hybrid retrieval over tasks/notes to agents via a CLI with pluggable storage adapters._
 
-84. **[sqlite-graph-memory](https://github.com/Palo-Alto-AI-Research-Lab/sqlite-graph-memory)**
-      ![Star](https://img.shields.io/github/stars/Palo-Alto-AI-Research-Lab/sqlite-graph-memory.svg?style=social&label=Star)
-      [[code](https://github.com/Palo-Alto-AI-Research-Lab/sqlite-graph-memory)]
-      _Graph RAG memory for agents over a markdown vault: dense retrieval, hand-curated wikilink 1-hop expansion, cross-encoder rerank, per-turn SQLite ledger._
+84. **[sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)**
+      ![Star](https://img.shields.io/github/stars/tonydzi/sqlite-graph-memory.svg?style=social&label=Star)
+      [[code](https://github.com/tonydzi/sqlite-graph-memory)]
+      _Graph RAG memory for agents over a markdown vault: dense retrieval, hand-curated wikilink 1-hop expansion, opt-in cross-encoder rerank, per-turn SQLite ledger._
 
 85. **[A3M Router](https://github.com/Das-rebel/a3m-router)**
       ![Star](https://img.shields.io/github/stars/Das-rebel/a3m-router.svg?style=social&label=Star)
@@ -1337,8 +1337,8 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     _Public evaluation platform: participants expose Add/Search APIs and are scored on textual-memory and coding-agent-memory tracks._
 
 - **[Agent Memory Benchmark (AMB)](https://agentmemorybenchmark.ai/)**
-    [[code](https://github.com/vectorize-io/agent-memory-benchmark)]
-    _Open harness and leaderboard scoring memory providers on accuracy, latency, and token cost over six datasets; built by Vectorize, whose Hindsight is among the providers._
+    [[code](https://github.com/hindsightai/agent-memory-benchmark)]
+    _Open harness and leaderboard scoring memory providers on accuracy, latency, and token cost over six datasets; built by Hindsight AI, whose Hindsight is a provider._
 
 - **OmniMemEval**
     [[code](https://github.com/MemTensor/OmniMemEval)]
