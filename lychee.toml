@@ -10,6 +10,15 @@ user_agent = "Mozilla/5.0 (compatible; lychee link checker)"
 # accept their anti-bot status codes instead of excluding the links entirely.
 accept = ["200..=206", "403", "429"]
 
+# GitHub answers bursts of file-page requests (github.com/<owner>/<repo>/blob/...)
+# from CI runners with 503: 27 healthy links failed that way on 2026-11-23 and 8
+# on 2026-11-30. Check those links through raw.githubusercontent.com instead. It
+# serves the same file at the same ref, so a missing file or repository is still
+# a 404.
+remap = [
+  "^https://github\\.com/([^/]+)/([^/]+)/blob/(.+)$ https://raw.githubusercontent.com/${1}/${2}/${3}",
+]
+
 exclude = [
   # Badge/chart services — dynamic images, not content links
   "img\\.shields\\.io",
