@@ -173,10 +173,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
      [[blog](https://blog.getzep.com/)]
      _Real-time temporal knowledge graphs for AI agents._
 
-8. **[TencentDB Agent Memory](https://github.com/Tencent/TencentDB-Agent-Memory)**
-     ![Star](https://img.shields.io/github/stars/Tencent/TencentDB-Agent-Memory.svg?style=social&label=Star)
-     [[code](https://github.com/Tencent/TencentDB-Agent-Memory)]
-     _Fully local long-term memory for AI agents via a 4-tier progressive pipeline, with zero external API dependencies._
+8. **[TencentDB Agent Memory](https://tencentdb-agent-memory.com/)**
+     ![Star](https://img.shields.io/github/stars/TencentCloud/TencentDB-Agent-Memory.svg?style=social&label=Star)
+     [[code](https://github.com/TencentCloud/TencentDB-Agent-Memory)]
+     _Self-hosted team memory server reached through a model proxy: conversations distilled by LLM into four layers (L0–L3), plus shared skills, LLM wiki and code graph._
 
 9. **[agentmemory](https://www.agent-memory.dev/)**
      ![Star](https://img.shields.io/github/stars/rohitg00/agentmemory.svg?style=social&label=Star)
