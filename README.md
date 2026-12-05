@@ -1111,7 +1111,7 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    _Desktop memory app (Windows, macOS, Linux); watched folders feed separate vaults; vector and local BM25 search; MIT MCP server; BEAM 49.2% at 10M, self-reported._
 
 -  [Membase](https://membase.com/)
-   [[code](https://github.com/unibaseio/membase)]
+   [[code](https://github.com/membaseai/membase)]
    [[docs](https://docs.membase.com/build/reference/sdk-quickstart/)]
    [[eval](https://membase.com/research)]
    _Memory layer shared by Claude, ChatGPT, Cursor and custom agents via MCP or MIT-licensed Python/TypeScript SDKs; hosted, or local on a compiled engine._
@@ -1184,7 +1184,7 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    _Hosted graph memory and code-symbol index for coding agents over REST and MCP: no-LLM writes, BM25-based recall, Supersedes edges suppressing outdated facts; MIT MCP connector._
 
 -  [MIND](https://www.m-i-n-d.ai/)
-   [[code](https://github.com/theastraway/mind-mcp-server)]
+   [[code](https://github.com/theastraway/MIND_mcp)]
    [[docs](https://www.m-i-n-d.ai/mcp.html)]
    _Hosted personal knowledge-graph memory for AI agents; MIT MCP server and remote OAuth MCP endpoint share one memory across Claude, Cursor and other clients._
 
@@ -1203,12 +1203,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
 
 -  [MemPalace](https://github.com/MemPalace/mempalace) ⚠️ Disputed (third-party critiques challenge the project's core claims; last checked 2026-07)
-   [[code](https://github.com/milla-jovovich/mempalace)]
+   [[code](https://github.com/MemPalace/mempalace)]
    [[critique1](https://www.youtube.com/watch?v=WlxNNvDHJkE), [critique2](https://penfieldlabs.substack.com/p/milla-jovovich-just-released-an-ai)]
    _Developed by actress [Milla Jovovich](https://en.wikipedia.org/wiki/Milla_Jovovich) and her friends_
 
 -  [Memvid](https://www.memvid.com/) ⚠️ Disputed (technical critique raised in GitHub issues, since deleted but archived; last checked 2026-07)
-   [[code](https://github.com/Olow304/memvid)]
+   [[code](https://github.com/memvid/memvid)]
    [[critique (archived)](https://web.archive.org/web/20250807093442/https://github.com/Olow304/memvid/issues/49)]
 
 -  [Memary](https://kingjulio8238.github.io/memarydocs/) ❄️ Inactive (no significant development activity; last checked 2026-07)
@@ -1497,7 +1497,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 #### 🗓️ 2024
 
 -  **[MovieChat+: Question-aware Sparse Memory for Long Video Question Answering](https://arxiv.org/abs/2404.17176)**
-     [[code](https://github.com/rese1f/MovieChat)]
+     [[code](https://github.com/wenhaochai/MovieChat)]
 
 -  **[CinePile: A Long Video Question Answering Dataset and Benchmark](https://arxiv.org/abs/2405.08813)**
      [[code](https://huggingface.co/datasets/tomg-group-umd/cinepile)]
@@ -1551,7 +1551,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 #### 🗓️ 2025
 
 - **[MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems](https://arxiv.org/abs/2510.17281)**
-    [[code](https://github.com/LittleDinoC/MemoryBench)]
+    [[code](https://github.com/THUIR/MemoryBench)]
     [[data](https://huggingface.co/datasets/THUIR/MemoryBench)]
 
 - **[ARE: Scaling Up Agent Environments and Evaluations](https://arxiv.org/abs/2509.17158)**
@@ -1622,7 +1622,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[code](https://github.com/aiming-lab/SimpleMem)]
 
 - **[Beyond Similarity Search: Tenure and the Case for Structured Belief State in LLM Memory](https://arxiv.org/abs/2605.11325)**
-    [[code](https://github.com/jeffreyflynt/tenure)]
+    [[code](https://github.com/tenurehq/tenure)]
 
 - [Self-Correcting Long-Horizon Search Agents via Tree-Structured Memory](https://arxiv.org/abs/2608.10676) (ReTree)
 
@@ -1714,7 +1714,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[code](https://github.com/microsoft/Mnemis)]
 
 - **[MAGMA: A Multi-Graph based Agentic Memory Architecture for AI Agents](https://arxiv.org/abs/2601.03236)**
-    [[code](https://github.com/FredJiang0324/MAMGA)]
+    [[code](https://github.com/FredJiang0324/MAGMA)]
 
 - **[TraceMem: Weaving Narrative Memory Schemata from User Conversational Traces](https://arxiv.org/abs/2602.09712)**
     [[code](https://github.com/YimingShu-teay/TraceMem)]
@@ -1783,7 +1783,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[proj](https://memgui-agent.github.io/)]
 
 - **[FluxMem: Adaptive Hierarchical Memory for Streaming Video Understanding](https://arxiv.org/abs/2603.02096)**
-    [[code](https://github.com/YiwengXie/FluxMem)]
+    [[code](https://github.com/ShareLab-SII/FluxMem)]
     [[proj](https://yiwengxie.com/FluxMem/)]
 
 - **[SE-GA: Memory-Augmented Self-Evolution for GUI Agents](https://arxiv.org/abs/2605.16883)**
@@ -1827,7 +1827,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 #### 🗓️ 2025
 
 - **[VisMem: Latent Vision Memory Unlocks Potential of Vision-Language Models](https://arxiv.org/abs/2511.11007)**
-    [[code](https://github.com/YU-deep/VisMem)]
+    [[code](https://github.com/xlyu0106/VisMem)]
 
 - **[WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning](https://arxiv.org/abs/2512.02425)**
     [[code](https://github.com/wgcyeo/WorldMM)]
@@ -1907,7 +1907,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[code](https://github.com/Kevin-thu/StoryMem)]
 
 - **[MemFlow: Flowing Adaptive Memory for Consistent and Efficient Long Video Narratives](https://arxiv.org/abs/2512.14699)**
-    [[code](https://github.com/KlingTeam/MemFlow)]
+    [[code](https://github.com/KlingAIResearch/MemFlow)]
 
 - **[MotionRAG: Motion Retrieval-Augmented Image-to-Video Generation](http://arxiv.org/abs/2509.26391)**
     [[code](https://github.com/MCG-NJU/MotionRAG)]
@@ -1990,7 +1990,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[code](https://github.com/OpenSparseLLMs/MoM)]
 
 - **[MLP Memory: Language Modeling with Retriever-pretrained External Memory](https://arxiv.org/abs/2508.01832)**
-    [[code](https://github.com/Rubin-Wei/MLPMemory)]
+    [[code](https://github.com/LUMIA-Group/MLPMemory)]
 
 - **[Memory Decoder: A Pretrained, Plug-and-Play Memory for Large Language Models](https://www.arxiv.org/abs/2508.09874)**
     [[code](https://github.com/LUMIA-Group/MemoryDecoder)]
@@ -2112,7 +2112,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[code](https://github.com/Memento-Teams/Memento-Skills)]
 
 - **[Memento 2: Learning by Stateful Reflective Memory](https://arxiv.org/abs/2512.22716)**
-    [[code](https://github.com/Agent-on-the-Fly/Memento)]
+    [[code](https://github.com/Memento-Teams/Memento)]
 
 - **[Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning](https://arxiv.org/abs/2603.00903)** (FAME)
     [[code](https://github.com/datake/FAME)]
@@ -2121,7 +2121,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[code](https://github.com/ViktorAxelsen/MemSkill)]
 
 - **[ProcMEM: Learning Reusable Procedural Memory from Experience via Non-Parametric PPO for LLM Agents](https://arxiv.org/abs/2602.01869)**
-    [[code](https://github.com/Miracle1207/ProcMEM)]
+    [[code](https://github.com/Miracle1207/Skill-Pro)]
 
 - **[MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory](https://arxiv.org/abs/2601.03192)**
     [[code](https://github.com/MemTensor/MemRL)]
@@ -2184,7 +2184,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[code](https://github.com/wangyu-ustc/Mem-alpha)]
 
 - **[Memento: Fine-tuning LLM Agents without Fine-tuning LLMs](https://arxiv.org/abs/2508.16153)**
-    [[code](https://github.com/Agent-on-the-Fly/Memento)]
+    [[code](https://github.com/Memento-Teams/Memento)]
 
 - **[Goal-Directed Search Outperforms Goal-Agnostic Memory Compression in Long-Context Memory Tasks](https://arxiv.org/abs/2511.21726)**
     [[code](https://arxiv.org/abs/2511.21726)]
