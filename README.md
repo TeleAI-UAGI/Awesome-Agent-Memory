@@ -1057,13 +1057,6 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[license](https://github.com/ceniran/moraine-home/blob/main/LICENSE)]
    _Local-first memory workbench for personal agents and companions: hybrid keyword/vector retrieval, human-and-agent review of candidates, reversible consolidation, timelines, and MCP/HTTP interfaces._
 
--  [ByteRover](https://www.byterover.dev/)
-   [[source-available](https://github.com/campfirein/byterover-cli)]
-   [[license](https://github.com/campfirein/byterover-cli/blob/main/LICENSE)]
-   [[paper](https://arxiv.org/abs/2604.01599)]
-   [[docs](https://docs.byterover.dev/)]
-   _LLM-curated hierarchical context tree for coding agents, with git-like branching, cloud sync, and MCP; formerly Cipher._
-
 -  [Context Mode](https://context-mode.com/)
    [[source-available](https://github.com/mksglu/context-mode)]
    [[license](https://github.com/mksglu/context-mode/blob/main/LICENSE)]
@@ -1223,6 +1216,12 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 -  brethof-brain ❄️ Inactive (repository removed; `github.com/BrethofAI/brethof-brain-client` returns 404, and the vendor [announces Brethof Keel](https://brethof.ai/keel/) as its replacement; last checked 2026-12)
    _Memory for 20 coding-agent harnesses via hooks: session-start brief, per-prompt recall, archived turns, decisions with date and reason; local or hosted store, vendor-side processing._
+
+-  [ByteRover](https://docs.byterover.dev/) ❄️ Inactive (repository archived, last commit 2026-06; the vendor [now offers document search](https://www.byterover.ai/) instead; last checked 2026-12)
+   [[source-available](https://github.com/campfirein/byterover-cli)]
+   [[license](https://github.com/campfirein/byterover-cli/blob/main/LICENSE)]
+   [[paper](https://arxiv.org/abs/2604.01599)]
+   _LLM-curated hierarchical context tree for coding agents, with git-like branching, cloud sync, and MCP; formerly Cipher._
 
 ---
 
