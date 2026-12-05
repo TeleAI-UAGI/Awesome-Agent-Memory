@@ -11,13 +11,64 @@ on:
 
 permissions:
   contents: read
+  issues: write # the scheduled run reports failures in an issue
 
 jobs:
   check:
     runs-on: ubuntu-latest
+    env:
+      ISSUE_LABEL: star-order
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
     steps:
       - uses: actions/checkout@v4
       - name: Check Open-Source section is sorted by stars
-        run: python3 scripts/check_star_order.py README.md
+        run: |
+          set -o pipefail
+          python3 scripts/check_star_order.py README.md 2>&1 | tee star-order.txt
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # A failed scheduled run shows only on the Actions tab, where it is easy to
+      # miss. Report it in one issue: opened on the first failure, commented on
+      # while it keeps failing, and closed once the check passes on main again.
+      - name: Report a scheduled failure in an issue
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Keep the problem sections of the report and leave out the full
+          # table and the suggested order, which the run log has.
+          awk '
+            /^(WARN:|GITHUB_TOKEN|No open-source entries)/ { print; next }
+            /^(Star badges not attached|Out of order|Wrong side)/ { show = 1 }
+            /^$/ { show = 0 }
+            show { print }
+          ' star-order.txt > problems.txt 2>/dev/null || true
+          if [ ! -s problems.txt ]; then
+            tail -n 40 star-order.txt > problems.txt 2>/dev/null || echo "The check wrote no report; see the run log." > problems.txt
+          fi
+          {
+            echo "The scheduled star-order check failed on $(date -u +%F): [workflow run]($RUN_URL)."
+            echo
+            echo '```text'
+            head -c 60000 problems.txt
+            echo '```'
+            echo
+            echo 'To re-sort, run `GITHUB_TOKEN=$(gh auth token) python3 scripts/fix_star_order.py --write` and commit the result. An entry on the wrong side of the 100-star boundary is moved between the main list and Emerging projects by hand.'
+          } > issue-body.md
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --label "$ISSUE_LABEL" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body-file issue-body.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Star-order check failed: Open-Source list needs a re-sort" \
+              --label "$ISSUE_LABEL" --label automated --body-file issue-body.md
+          fi
+
+      - name: Close the issue once the check passes on main
+        if: success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue list --repo "$GITHUB_REPOSITORY" --label "$ISSUE_LABEL" --state open --json number --jq '.[].number' |
+            xargs -r -I{} gh issue close {} --repo "$GITHUB_REPOSITORY" \
+              --comment "The star-order check passes on main again: [workflow run]($RUN_URL). Closing automatically."

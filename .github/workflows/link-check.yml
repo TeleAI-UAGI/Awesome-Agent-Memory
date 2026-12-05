@@ -11,10 +11,14 @@ on:
 
 permissions:
   contents: read
+  issues: write # the scheduled run reports failures in an issue
 
 jobs:
   lychee:
     runs-on: ubuntu-latest
+    env:
+      ISSUE_LABEL: link-rot
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
     steps:
       - uses: actions/checkout@v4
       - name: Check links in README
@@ -24,3 +28,37 @@ jobs:
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # A failed scheduled run shows only on the Actions tab, where it is easy to
+      # miss. Report it in one issue: opened on the first failure, commented on
+      # while it keeps failing, and closed once the check passes on main again.
+      - name: Report a scheduled failure in an issue
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "The scheduled link check failed on $(date -u +%F): [workflow run]($RUN_URL)."
+            echo
+            if [ -s lychee/out.md ]; then
+              head -c 60000 lychee/out.md
+            else
+              echo "lychee wrote no report; see the run log."
+            fi
+          } > issue-body.md
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --label "$ISSUE_LABEL" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body-file issue-body.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Link check failed: dead links in README" \
+              --label "$ISSUE_LABEL" --label automated --body-file issue-body.md
+          fi
+
+      - name: Close the issue once the check passes on main
+        if: success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue list --repo "$GITHUB_REPOSITORY" --label "$ISSUE_LABEL" --state open --json number --jq '.[].number' |
+            xargs -r -I{} gh issue close {} --repo "$GITHUB_REPOSITORY" \
+              --comment "The link check passes on main again: [workflow run]($RUN_URL). Closing automatically."
