@@ -234,9 +234,9 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://evals.honcho.dev/)]
       _Memory library for stateful agents with a focus on user modeling._
 
-18. **[OpenMemory](https://openmemory.cavira.app/)**
-      ![Star](https://img.shields.io/github/stars/caviraoss/openmemory.svg?style=social&label=Star)
-      [[code](https://github.com/caviraoss/openmemory)]
+18. **[LongMemory (formerly OpenMemory)](https://cavira.app/projects/longmemory)**
+      ![Star](https://img.shields.io/github/stars/CaviraOSS/LongMemory.svg?style=social&label=Star)
+      [[code](https://github.com/CaviraOSS/LongMemory)]
       _Local persistent memory store for LLM apps (Claude Desktop, Copilot, Codex, etc.)._
 
 19. **[memory-lancedb-pro](https://github.com/CortexReach/memory-lancedb-pro)**
