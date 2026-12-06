@@ -1778,6 +1778,10 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[GraphMemix: Query-Aware Evidence Forests for Long-Term Multimodal Agent Memory](https://arxiv.org/abs/2608.26983)**
+    [[code](https://github.com/memorax-ai/graphmemix)]
+    [[data](https://huggingface.co/datasets/oking0197/graphmemix-benchmarks)]
+
 - **[LightMem-Ego: Your AI Memory for Everyday Life](https://arxiv.org/abs/2607.11487)**
     [[code](https://github.com/zjunlp/LightMem-Ego)]
 
