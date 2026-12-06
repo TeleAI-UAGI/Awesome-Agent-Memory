@@ -1202,6 +1202,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[license](https://github.com/99ways-io/minetique/blob/main/LICENSE)]
    _Git knowledge base that Claude Code and Codex read before each task; records what made a confirmed result right, with source and evidence per lesson._
 
+-  [ValorBrain](https://valorbrain.com.br/)
+   [[code](https://github.com/ValorBrain/valorbrain-cli)]
+   [[docs](https://docs.valorbrain.com.br)]
+   _Hosted shared memory for teams of AI agents over MCP: keyed, dated facts, decisions and handoffs, newest fact wins; remote OAuth endpoint and MIT CLI._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
