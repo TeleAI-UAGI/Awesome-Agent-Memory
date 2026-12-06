@@ -2232,6 +2232,10 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[Freehand: The Bitter Lesson Comes to Agent Harnesses](https://arxiv.org/abs/2612.02442)**
+    [[code](https://github.com/microsoft/FreeHand)]
+    [[proj](https://microsoft.github.io/FreeHand/)]
+
 - **[REMORY: Learning Residual Memory for Context Compaction](https://arxiv.org/abs/2610.11287)**
     [[code](https://github.com/fudan-generative-vision/Remory)]
 
