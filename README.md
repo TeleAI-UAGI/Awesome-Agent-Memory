@@ -1961,6 +1961,11 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     + [Pooling Engram Conditional Memory in Large Language Models using CXL](https://arxiv.org/abs/2603.10087)
     + [A Collision-Free Hot-Tier Extension for Engram-Style Conditional Memory: A Controlled Study of Training Dynamics](https://arxiv.org/abs/2601.16531)
 
+- **[MemOnce: A Scalable Memory Architecture for Large Language Models](https://arxiv.org/abs/2611.27973)**
+    [[code](https://github.com/Clare-Nie/MemOnce)]
+    [[proj](https://clare-nie.github.io/MemOnce)]
+    [[model](https://huggingface.co/ClareNie/MemOnce)]
+
 - **[MemT-1.0: Towards Memory-Native Evolution](https://arxiv.org/abs/2610.26825)**
     [[code](https://github.com/MemTensor/MemT-1.0)]
     [[model](https://huggingface.co/collections/MemTensor/memt-1)]
