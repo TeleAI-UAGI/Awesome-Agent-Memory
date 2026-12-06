@@ -963,6 +963,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/sohan-bhat/agent-ctx)]
       _Local SQLite memory shared by coding agents of different vendors through a stdio MCP server and hooks: checkpoints, handoffs and rules, with no background process._
 
+149. **[Somnia](https://cliping2077.github.io/somnia/)**
+      ![Star](https://img.shields.io/github/stars/Cliping2077/somnia.svg?style=social&label=Star)
+      [[code](https://github.com/Cliping2077/somnia)]
+      _Local-first sleep-stage memory MCP server: consolidates idle sessions into scoped, quote-verified memories with a cited Dream Journal and restorable snapshots._
+
 </details>
 
 ### Closed-Source
