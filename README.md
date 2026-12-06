@@ -1776,6 +1776,10 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 - **[OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction](https://arxiv.org/abs/2610.01762)**
     [[code](https://github.com/MCG-NJU/OneStreamer)]
 
+- **[GraphMemix: Query-Aware Evidence Forests for Long-Term Multimodal Agent Memory](https://arxiv.org/abs/2608.26983)**
+    [[code](https://github.com/memorax-ai/graphmemix)]
+    [[data](https://huggingface.co/datasets/oking0197/graphmemix-benchmarks)]
+
 - **[VoiceMem: Streaming Dual-Brain Memory for Real-Time Interaction](https://arxiv.org/abs/2608.26005)**
     [[code](https://github.com/xzf-thu/VoiceMem)]
     [[proj](https://xzf-thu.github.io/VoiceMem/)]
