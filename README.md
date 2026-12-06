@@ -2061,6 +2061,11 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher](https://arxiv.org/abs/2611.26510)**
+    [[code](https://github.com/RUCAIBox/AutoMaster)]
+    [[proj](https://aweai-team.github.io/AutoMaster/)]
+    [[model](https://huggingface.co/collections/RUC-AIBOX/automaster)]
+
 - **[Learning from Repair Experience: Self-Evolving Agents for Automated Vulnerability Repair](https://arxiv.org/abs/2605.30105)** (EvoRepair)
     [[code](https://github.com/iSEngLab/Learn-from-Repair-Experience)]
     [[proj](https://sites.google.com/view/evorepair)]
