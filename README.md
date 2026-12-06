@@ -963,6 +963,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/sohan-bhat/agent-ctx)]
       _Local SQLite memory shared by coding agents of different vendors through a stdio MCP server and hooks: checkpoints, handoffs and rules, with no background process._
 
+149. **[Agent Register](https://github.com/SamBagetAI/agent-register)**
+      ![Star](https://img.shields.io/github/stars/SamBagetAI/agent-register.svg?style=social&label=Star)
+      [[code](https://github.com/SamBagetAI/agent-register)]
+      [[eval](https://github.com/SamBagetAI/agent-register#check-the-numbers)]
+      _Record kept by code outside the model, shown to the agent at every call: actions and outcomes counted per counterpart, such as refusals per supplier._
+
 </details>
 
 ### Closed-Source
