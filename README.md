@@ -2061,6 +2061,10 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[Learning from Repair Experience: Self-Evolving Agents for Automated Vulnerability Repair](https://arxiv.org/abs/2605.30105)** (EvoRepair)
+    [[code](https://github.com/iSEngLab/Learn-from-Repair-Experience)]
+    [[proj](https://sites.google.com/view/evorepair)]
+
 - **[RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments](https://arxiv.org/abs/2609.15364)**
     [[code](https://github.com/AetherLabsAI/RSIAgent)]
     [[proj](https://aetherlabsai.github.io/RSIAgent/)]
