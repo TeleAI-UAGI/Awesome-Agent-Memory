@@ -1347,6 +1347,11 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[The Evidence Was at Rank 500: A Preregistered Diagnosis of AI Memory over Three-Year Customer Histories](https://doi.org/10.5281/zenodo.24699845)**
+    (The Years Later Paper)
+    [[code](https://github.com/terracore-kr/ai-memory-date-test/tree/main/years-later)]
+    _1,161 questions over 29 synthetic three-year customer histories, with an offline check of where evidence ranks in retrieval; by Belcore, one of the systems measured._
+
 - **[Remembering When: A Preregistered Test of Dates in AI Memory Systems](https://doi.org/10.5281/zenodo.24500314)**
     (The AI Memory Date Test Paper)
     [[code](https://github.com/terracore-kr/ai-memory-date-test)]
