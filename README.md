@@ -986,9 +986,9 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 
 -  [MemoraX](https://memorax.ai/)
    [[spec](https://memorax.ai/spec/)]
-   [[platform](https://platform.memorax.net/)]
+   [[platform](https://platform.memoraxai.com/)]
    _Memory layer for long-horizon agents from MemoraX AI; core system is API-only; #1, Agent Memory Leaderboard (industry textual, 2026-08)._
-   -  [MemoraX Code](https://code.memorax.net/)   
+   -  [MemoraX Code](https://code.memoraxai.com/)   
       [[code](https://github.com/memorax-ai/memorax-code)]
       _Coding-agent memory product—not a text-chatbot memory layer—that carries engineering experience, repository knowledge, preferences, and procedures across tasks and sessions._
 
@@ -1361,7 +1361,7 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[code](https://github.com/LF-Labs-Inc/memory-bench)]
     _Assistant-memory benchmark over a fictional user's six months: 2,080 probes (half private) on forgetting, scope leaks, poisoning and recall; from Dawnmere's makers, who score Dawnmere._
 
-- **[Agent Memory Leaderboard](https://agentmemories.ai/home)**
+- **[Agent Memory Leaderboard](https://agentmemoryleaderboard.ai/)**
     [[code](https://github.com/AML-memory/agent-memory-leaderboard)]
     _Public evaluation platform: participants expose Add/Search APIs and are scored on textual-memory and coding-agent-memory tracks._
 
