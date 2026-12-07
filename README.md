@@ -645,7 +645,7 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 89. **[AtMem](https://github.com/aetna000/atmem)**
       ![Star](https://img.shields.io/github/stars/aetna000/atmem.svg?style=social&label=Star)
       [[code](https://github.com/aetna000/atmem)]
-      _Local-first agent memory with governed retrieval, provenance, lifecycle controls, delegated context delivery, execution evidence, SQLite storage, MCP, and an audit dashboard._
+      _Local-first SQLite/MCP agent memory that signs a receipt for every read, tracing which agents saw a wrong memory and quarantining what they wrote._
 
 90. **[VOOL](https://github.com/Parad0x-Labs/vool)**
       ![Star](https://img.shields.io/github/stars/Parad0x-Labs/vool.svg?style=social&label=Star)
