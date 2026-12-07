@@ -2368,6 +2368,10 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 ## 🔒 Memory Security & Defense
 
+- **[Agent Memory Is a Surface for Endogenous Authorization Laundering](https://arxiv.org/abs/2609.01836)**
+    [[code](https://github.com/tommasocerruti/eal-bench)]
+    _EAL-Bench measures whether errors in an agent’s stored permissions lead it to take unauthorized actions._
+
 - **[Agent Memory Guard](https://owasp.org/www-project-agent-memory-guard/)**
     [[code](https://github.com/OWASP/www-project-agent-memory-guard)]
     _OWASP runtime defense layer that screens agent memory writes for poisoning: multi-layer validation with semantic anomaly detection, entropy scoring, and provenance verification._
