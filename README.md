@@ -2402,6 +2402,11 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[demo](https://rishabhpande.github.io/memory-poison-lab/)]
     _Local test range replaying six synthetic memory-poisoning attacks against a scripted agent on three memory backends, with write screening, origin-aware recall and conflict-scoped repair._
 
+- **[Agent Memory Is a Surface for Endogenous Authorization Laundering](https://arxiv.org/abs/2609.01836)**
+    (The EAL-Bench Paper)
+    [[code](https://github.com/tommasocerruti/eal-bench)]
+    _Benchmark of whether errors in an agent's own stored permissions lead it to take unauthorized actions, with no external attack._
+
 ---
 
 ## 📰 Articles
