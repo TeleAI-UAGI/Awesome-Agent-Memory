@@ -404,18 +404,18 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/fpytloun/mnemory)]
       _Multi-type agent memory (facts, preferences, episodic) with TTLs, user/agent scoping, and an MCP server._
 
-48. **[Statewave](https://statewave.ai/)**
+48. **[openJiuwen agent-memory](https://gitcode.com/openJiuwen/agent-memory)**
+      ![Star](https://img.shields.io/github/stars/openJiuwen-ai/agent-memory.svg?style=social&label=Star)
+      [[code](https://github.com/openJiuwen-ai/agent-memory)]
+      [[docs](https://github.com/openJiuwen-ai/agent-memory/tree/mem2.0/docs/en)]
+      _Framework-agnostic long-term memory from openJiuwen: layered extraction into facts, events and profiles, hybrid BM25/vector recall with reranking, scope isolation; Python SDK, HTTP API, CLI, MCP._
+
+49. **[Statewave](https://statewave.ai/)**
       ![Star](https://img.shields.io/github/stars/smaramwbc/statewave.svg?style=social&label=Star)
       [[code](https://github.com/smaramwbc/statewave)]
       [[docs](https://github.com/smaramwbc/statewave-docs)]
       [[blog](https://www.statewave.ai/blog)]
       _Open-source memory runtime for AI agents serving reproducible, provenance-tagged context bundles instead of query-time retrieval; self-hosted on Postgres + pgvector with Python/TypeScript SDKs._
-
-49. **[openJiuwen agent-memory](https://gitcode.com/openJiuwen/agent-memory)**
-      ![Star](https://img.shields.io/github/stars/openJiuwen-ai/agent-memory.svg?style=social&label=Star)
-      [[code](https://github.com/openJiuwen-ai/agent-memory)]
-      [[docs](https://github.com/openJiuwen-ai/agent-memory/tree/mem2.0/docs/en)]
-      _Framework-agnostic long-term memory from openJiuwen: layered extraction into facts, events and profiles, hybrid BM25/vector recall with reranking, scope isolation; Python SDK, HTTP API, CLI, MCP._
 
 50. **[Remnic](https://remnic.ai/)**
       ![Star](https://img.shields.io/github/stars/joshuaswarren/remnic.svg?style=social&label=Star)
@@ -500,22 +500,22 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/RetainDB/RetainDB)]
       _Local-first agent memory with noise filtering, typed facts, reuse-based reinforcement, and BM25 + vector + graph retrieval with RRF and reranking; Apache-2.0 core, BSL-1.1 server._
 
-64. **[Renor](https://renor.cloud)**
+64. **[SOP.md](https://hooosberg.com/sop/)**
+      ![Star](https://img.shields.io/github/stars/hooosberg/SOP.md.svg?style=social&label=Star)
+      [[code](https://github.com/hooosberg/SOP.md)]
+      [[spec](https://github.com/hooosberg/SOP.md/blob/main/SPEC.md)]
+      _Plain-text spec and stdlib CLI for agent workflows as Markdown SOP files: `run.yaml` resumes unfinished runs; a `trails.log` of decaying outcome marks steers later routing._
+
+65. **[Renor](https://renor.cloud)**
       ![Star](https://img.shields.io/github/stars/renorai/renor-engine.svg?style=social&label=Star)
       [[code](https://github.com/renorai/renor-engine)]
       [[docs](https://renor.mintlify.app)]
       _Coding-agent memory over MCP: one owner's Markdown notes, recalled across Claude Code, Codex and Cursor by keyword or optional embedding search; hosted or self-hosted._
 
-65. **[widemem-ai](https://widemem.ai)**
+66. **[widemem-ai](https://widemem.ai)**
       ![Star](https://img.shields.io/github/stars/remete618/widemem-ai.svg?style=social&label=Star)
       [[code](https://github.com/remete618/widemem-ai)]
       _Lightweight memory layer with importance scoring, temporal decay, and 3-tier hierarchy._
-
-66. **[SOP.md](https://hooosberg.com/sop/)**
-      ![Star](https://img.shields.io/github/stars/hooosberg/SOP.md.svg?style=social&label=Star)
-      [[code](https://github.com/hooosberg/SOP.md)]
-      [[spec](https://github.com/hooosberg/SOP.md/blob/main/SPEC.md)]
-      _Plain-text spec and stdlib CLI for agent workflows as Markdown SOP files: `run.yaml` resumes unfinished runs; a `trails.log` of decaying outcome marks steers later routing._
 
 67. **[memclaw (Felo)](https://memclaw.me)**
       ![Star](https://img.shields.io/github/stars/Felo-Inc/memclaw.svg?style=social&label=Star)
@@ -542,16 +542,16 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/maximem-ai/maximem_synap_core/blob/main/benchmarks/RESULTS.md)]
       _Self-hosted memory server: extracts facts, preferences, events and episodes with the user's LLM, resolves entities, vector + graph retrieval; Docker Compose stack, shares Synap's SDKs._
 
-71. **[Data Olympus](https://github.com/knaisoma/data-olympus)**
-      ![Star](https://img.shields.io/github/stars/knaisoma/data-olympus.svg?style=social&label=Star)
-      [[code](https://github.com/knaisoma/data-olympus)]
-      _Governed project memory for AI coding agents: agents propose learnings, humans promote them, and MCP retrieval serves only in-force knowledge after validity and supersession checks._
-
-72. **[ZenBrain](https://zensation.ai/en)**
+71. **[ZenBrain](https://zensation.ai/en)**
       ![Star](https://img.shields.io/github/stars/zensation-ai/zenbrain.svg?style=social&label=Star)
       [[code](https://github.com/zensation-ai/zenbrain)]
       [[paper](https://arxiv.org/abs/2604.23878)]
       _Neuroscience-inspired 7-layer memory architecture for autonomous agents in zero-dependency TypeScript, with FSRS spaced repetition, Hebbian learning, and sleep-cycle consolidation._
+
+72. **[Data Olympus](https://github.com/knaisoma/data-olympus)**
+      ![Star](https://img.shields.io/github/stars/knaisoma/data-olympus.svg?style=social&label=Star)
+      [[code](https://github.com/knaisoma/data-olympus)]
+      _Governed project memory for AI coding agents: agents propose learnings, humans promote them, and MCP retrieval serves only in-force knowledge after validity and supersession checks._
 
 73. **[QuoteMem](https://github.com/QuoteMem/QuoteMem)**
       ![Star](https://img.shields.io/github/stars/QuoteMem/QuoteMem.svg?style=social&label=Star)
