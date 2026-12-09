@@ -1719,6 +1719,9 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](https://arxiv.org/abs/2612.03541)**
+    [[code](https://github.com/JiajunZhu530/Schema-Mem)]
+
 - **[Panini: Continual Learning in Token Space via Structured Memory](https://arxiv.org/abs/2602.15156)**
     [[code](https://github.com/roychowdhuryresearch/gsw-memory)]
 
