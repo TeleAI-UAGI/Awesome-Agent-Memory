@@ -1236,6 +1236,9 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://docs.helping.io/gateway/memory/)]
    _Hosted AI gateway with per-user memory: the model records facts under an app-chosen user id and recalls them in later conversations; list and forget routes._
 
+-  [STILL ME](https://wikiagent.id/still-me/)
+   _Proprietary hosted MCP server giving AI entities a hash-chained journal, layered long-term memory, and a wake package across sessions, clients, and models._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
