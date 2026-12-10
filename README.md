@@ -1235,6 +1235,9 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 -  [helping.io](https://helping.io/memory/)
    [[docs](https://docs.helping.io/gateway/memory/)]
    _Hosted AI gateway with per-user memory: the model records facts under an app-chosen user id and recalls them in later conversations; list and forget routes._
+-  [Memjar](https://memjar.online/)
+   [[docs](https://memjar.online/docs/api)]
+   _Experimental hosted memory for AI agents over MCP (remember, recall, forget) or a small REST API: notes shared between a person and their agents, plain keyword and tag search with no embeddings; free while the experiment runs, no SLA, data may be reset._
 
 ### Archival
 
