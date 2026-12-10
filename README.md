@@ -2444,6 +2444,10 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[code](https://github.com/tommasocerruti/eal-bench)]
     _Benchmark of whether errors in an agent's own stored permissions lead it to take unauthorized actions, with no external attack._
 
+- **[Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/abs/2612.07857)**
+    [[code](https://github.com/yagobski/learned-behavior-ambient-authority)]
+    _Learned memory notes acted as ambient authority across authorization contexts: six learning generations multiplied policy-denied releases 1.7–3.2× with no attacker; policy-key binding confines the drift._
+
 ---
 
 ## 📰 Articles
