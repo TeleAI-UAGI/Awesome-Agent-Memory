@@ -1236,6 +1236,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://docs.helping.io/gateway/memory/)]
    _Hosted AI gateway with per-user memory: the model records facts under an app-chosen user id and recalls them in later conversations; list and forget routes._
 
+-  [ownmem](https://ownmem.ai/)
+   [[code](https://github.com/ownmem-ai/cli)]
+   [[docs](https://ownmem.ai/docs/agents-mcp)]
+   _Client-side encrypted Markdown memory shared across AI clients through a hosted OAuth MCP server and an MIT CLI; server code is not public._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
