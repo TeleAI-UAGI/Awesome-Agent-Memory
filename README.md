@@ -1000,6 +1000,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/Hatsuki009/memory-core/blob/main/eval/BENCHMARKS.md)]
       _Local-first memory in append-only JSONL/Markdown files; distilled nodes cite verbatim transcript lines; MCP server and an OpenAI-compatible proxy that extracts memories with the upstream model._
 
+155. **[memory-conflict-gate](https://github.com/vertciti/memory-conflict-gate)**
+      ![Star](https://img.shields.io/github/stars/vertciti/memory-conflict-gate.svg?style=social&label=Star)
+      [[code](https://github.com/vertciti/memory-conflict-gate)]
+      _MIT-licensed, zero-dependency Python CLI and read-only stdio MCP server that freezes conflicting or expired agent memories with non-zero exits; unfreezing is CLI-only and records a required name and reason without authenticating them, the hash-chained audit trail covers CLI actions rather than MCP checks, and real enforcement needs separate file permissions, with no hosted option._
+
+
 </details>
 
 ### Closed-Source
