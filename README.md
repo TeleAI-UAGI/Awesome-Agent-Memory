@@ -1003,7 +1003,7 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 155. **[memory-conflict-gate](https://github.com/vertciti/memory-conflict-gate)**
       ![Star](https://img.shields.io/github/stars/vertciti/memory-conflict-gate.svg?style=social&label=Star)
       [[code](https://github.com/vertciti/memory-conflict-gate)]
-      _CLI and read-only MCP gate that freezes conflicting or expired agent memories with non-zero exits until a named human resolves them; hash-chained audit trail._
+      _MIT-licensed, zero-dependency Python CLI and read-only stdio MCP server that freezes conflicting or expired agent memories with non-zero exits; unfreezing is CLI-only and records a required name and reason without authenticating them, the hash-chained audit trail covers CLI actions rather than MCP checks, and real enforcement needs separate file permissions, with no hosted option._
 
 
 </details>
