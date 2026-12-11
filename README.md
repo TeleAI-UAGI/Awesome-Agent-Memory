@@ -1370,6 +1370,11 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **membench-mcp**
+    [[code](https://github.com/lalithbuilds/membench-mcp)]
+    [[leaderboard](https://lalithbuilds.github.io/membench-mcp/leaderboard.html)]
+    _Neutral benchmark and junk audit for MCP memory servers: black-box stdio harness (newline-delimited JSON-RPC 2.0) with one declarative JSON descriptor per server — no adapters; deterministic recall suite (recall@1/@5, MRR@5), pollution suite (retention, junk_hit_rate, duplicate_amplification — an automated replay of mem0 issue #4573), latency suite (p50/p95/mean/max, no exclusions); ships a ~60-line grep baseline as the reproducibility floor and re-runs all subjects weekly in CI._
+
 - **[The Evidence Was at Rank 500: A Preregistered Diagnosis of AI Memory over Three-Year Customer Histories](https://doi.org/10.5281/zenodo.24699845)**
     (The Years Later Paper)
     [[code](https://github.com/terracore-kr/ai-memory-date-test/tree/main/years-later)]
