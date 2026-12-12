@@ -1252,6 +1252,9 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://ownmem.ai/docs/agents-mcp)]
    _Client-side encrypted Markdown memory shared across AI clients through a hosted OAuth MCP server and an MIT CLI; server code is not public._
 
+-  [STILL ME](https://wikiagent.id/en/still-me/)
+   _Hosted MCP server giving AI entities a hash-chained journal, layered long-term memory, and a wake package across sessions, clients, and models; tools are in Indonesian._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
