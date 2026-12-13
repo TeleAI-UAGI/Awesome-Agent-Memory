@@ -936,9 +936,9 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       _Episodic memory plugin for DeepSeek Harness in one local SQLite file: entries are invalidated rather than deleted, and vector and FTS5 indexes can be rebuilt._
 
 143. **[Essence](https://essence.mabus.ai)**
-      ![Star](https://img.shields.io/github/stars/dpdanpittman/essence.svg?style=social&label=Star)
-      [[code](https://github.com/dpdanpittman/essence)]
-      [[docs](https://github.com/dpdanpittman/essence/blob/main/docs/setup.md)]
+      ![Star](https://img.shields.io/github/stars/thesiclab/essence.svg?style=social&label=Star)
+      [[code](https://github.com/thesiclab/essence)]
+      [[docs](https://github.com/thesiclab/essence/blob/main/docs/setup.md)]
       _Claude Code hooks and Markdown files (a portrait, per-area landscapes, monthly notes) that carry an agent's identity and work context across sessions._
 
 144. **[RCLL](https://rcll.ai)**
