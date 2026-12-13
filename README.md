@@ -1405,6 +1405,11 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[Memory Tax: Dissecting the Net Value of Agent Memory](https://arxiv.org/abs/2610.34073)**
+    [[code](https://github.com/hexuan21/MemoryTax)]
+    [[data](https://huggingface.co/datasets/hexuan21/MemoryTax-Res)]
+    [[proj](https://hexuan21.github.io/MemoryTax/)]
+
 - **[The Evidence Was at Rank 500: A Preregistered Diagnosis of AI Memory over Three-Year Customer Histories](https://doi.org/10.5281/zenodo.24699845)**
     (The Years Later Paper)
     [[code](https://github.com/terracore-kr/ai-memory-date-test/tree/main/years-later)]
