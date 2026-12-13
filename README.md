@@ -1451,7 +1451,8 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 - **[Cost and Accuracy of Long-Term Memory in Distributed Multi-Agent Systems Based on Large Language Models](https://arxiv.org/abs/2601.07978)**
     [[code](https://github.com/wolffbe/dmas-memory)]
 
-- [MemoryTax: The Bitter Lesson of Agent Memory](https://arxiv.org/abs/2610.29823)
+- **[MemoryTax: The Bitter Lesson of Agent Memory](https://arxiv.org/abs/2610.29823)**
+    [[code](https://github.com/zedong-peng/memorytax)]
     [[proj](https://zedongpeng.com/memorytax/)]
 
 #### 🗓️ 2025
