@@ -19,12 +19,43 @@ jobs:
     env:
       ISSUE_LABEL: link-rot
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      RECHECK_AFTER_SECONDS: 300
     steps:
       - uses: actions/checkout@v4
-      - name: Check links in README
+
+      # The README has about 1,400 unique links, so one slow or briefly unavailable
+      # host fails a run even when no link is dead: on 2026-12-15 a 503 on one site
+      # and timeouts on another each failed a run, and neither link was dead. The
+      # check therefore runs in two passes, and only the second can fail the job.
+      #
+      # lychee's cache (--cache, a .lycheecache file in the workspace) lets the
+      # second pass skip every link that returned a 2xx status in the first, so it
+      # requests again only the rest: the failures, and sites that answered with an
+      # accepted non-2xx status such as 403. The cache is not saved between runs.
+      - name: Check links in README (first pass)
+        id: first
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --config lychee.toml README.md
+          args: --config lychee.toml --cache README.md
+          fail: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # lychee exits with 2 when links failed. That is the only case worth a pause.
+      - name: Wait before the second pass
+        if: steps.first.outputs.exit_code == '2'
+        run: |
+          echo "First pass: some links failed. The second pass starts in $RECHECK_AFTER_SECONDS seconds and decides the result." | tee -a "$GITHUB_STEP_SUMMARY"
+          sleep "$RECHECK_AFTER_SECONDS"
+
+      # Runs after any first pass that did not exit 0, so a missing input or a
+      # configuration error (exit 1 or 3) is run again at once and fails here.
+      - name: Recheck the links that failed (second pass)
+        if: steps.first.outputs.exit_code != '0'
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml --cache README.md
+          output: lychee/recheck.md
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -40,7 +71,11 @@ jobs:
           {
             echo "The scheduled link check failed on $(date -u +%F): [workflow run]($RUN_URL)."
             echo
-            if [ -s lychee/out.md ]; then
+            if [ -s lychee/recheck.md ]; then
+              echo "This report is from the second pass, which ran $RECHECK_AFTER_SECONDS seconds after the first and requested again the links that had not passed."
+              echo
+              head -c 60000 lychee/recheck.md
+            elif [ -s lychee/out.md ]; then
               head -c 60000 lychee/out.md
             else
               echo "lychee wrote no report; see the run log."
