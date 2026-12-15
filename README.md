@@ -755,7 +755,8 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 109. **[hermeneutic](https://hermes-labs.ai/hermeneutic)**
       ![Star](https://img.shields.io/github/stars/hermes-labs-ai/hermeneutic.svg?style=social&label=Star)
       [[code](https://github.com/hermes-labs-ai/hermeneutic)]
-      _Turns corrections from AI agent logs into guidance for similar tasks: local semantic memory with prompt-context hooks and response checks._
+      [[docs](https://github.com/hermes-labs-ai/hermeneutic/blob/v0.1.18a1/docs/correction-memory-demo.md)]
+      _The local preview retrieves source-linked corrections for coding agents on later tasks after a reviewer approves the lessons for that project._
 
 110. **[Synapse](https://github.com/anshulyadav1976/synapse)**
       ![Star](https://img.shields.io/github/stars/anshulyadav1976/synapse.svg?style=social&label=Star)
