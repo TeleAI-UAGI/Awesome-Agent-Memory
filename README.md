@@ -1045,6 +1045,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/rxlee123/repomemguard)]
       _Cross-agent engineering memory over MCP: architecture decisions, dead ends and fixes recalled across sessions; pattern-matched secrets are redacted before storage._
 
+163. **[compactionguard](https://github.com/aniketatgithub/compactionguard)**
+      ![Star](https://img.shields.io/github/stars/aniketatgithub/compactionguard.svg?style=social&label=Star)
+      [[code](https://github.com/aniketatgithub/compactionguard)]
+      _Prevention-first compaction guard for coding agents: snapshots constraints before context compaction, re-injects dropped ones, audits retention. Local-only._
+
 </details>
 
 ### Closed-Source
