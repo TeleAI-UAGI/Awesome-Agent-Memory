@@ -1039,6 +1039,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/Hatsuki009/memory-core/blob/main/eval/BENCHMARKS.md)]
       _Local-first memory in append-only JSONL/Markdown files; distilled nodes cite verbatim transcript lines; MCP server and an OpenAI-compatible proxy that extracts memories with the upstream model._
 
+162. **[RepoMemGuard](https://github.com/rxlee123/repomemguard)**
+      ![Star](https://img.shields.io/github/stars/rxlee123/repomemguard.svg?style=social&label=Star)
+      [[code](https://github.com/rxlee123/repomemguard)]
+      _Cross-agent engineering memory over MCP: architecture decisions, dead ends and fixes recalled across sessions; pattern-matched secrets are redacted before storage._
+
 </details>
 
 ### Closed-Source
