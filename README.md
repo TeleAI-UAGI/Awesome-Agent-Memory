@@ -1331,6 +1331,11 @@ _Projects that are inactive or whose claims have been disputed by third parties.
    [[paper](https://arxiv.org/abs/2604.01599)]
    _LLM-curated hierarchical context tree for coding agents, with git-like branching, cloud sync, and MCP; formerly Cipher._
 
+-  [Strata Sample](https://github.com/Zerokool1986/Strata-sample)
+   [[source-available](https://github.com/Zerokool1986/Strata-sample)]
+   [[license](https://github.com/Zerokool1986/Strata-sample/blob/main/LICENSE.txt)]
+   _Plain-Markdown knowledge system for coding agents: typed entries carry status and provenance, superseded facts stay readable, and templates plus a worked example are included._
+
 ---
 
 ## 📖 Tutorials
