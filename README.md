@@ -1050,6 +1050,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/augmentation-ai/augmem)]
       _Local-first Rust MCP memory engine that lets compatible AI clients share decisions and corrections from a persistent local store without generative calls for retrieval._
 
+164. **[Continuum Cryo Vault](https://continuumspec.com)**
+      ![Star](https://img.shields.io/github/stars/continuum-spec/continuum.svg?style=social&label=Star)
+      [[code](https://github.com/continuum-spec/continuum)]
+      _Zero-knowledge Python CLI and Cloudflare D1 backend for client-side encrypted lossless archival of Claude Code, Cursor, Codex, OpenClaw, and Antigravity logs._
+
 </details>
 
 ### Closed-Source
