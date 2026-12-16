@@ -1045,6 +1045,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/rxlee123/repomemguard)]
       _Cross-agent engineering memory over MCP: architecture decisions, dead ends and fixes recalled across sessions; pattern-matched secrets are redacted before storage._
 
+163. **[Augmem](https://github.com/augmentation-ai/augmem)**
+      ![Star](https://img.shields.io/github/stars/augmentation-ai/augmem.svg?style=social&label=Star)
+      [[code](https://github.com/augmentation-ai/augmem)]
+      _Local-first Rust MCP memory engine that lets compatible AI clients share decisions and corrections from a persistent local store without generative calls for retrieval._
+
 </details>
 
 ### Closed-Source
