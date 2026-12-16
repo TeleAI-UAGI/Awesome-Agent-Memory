@@ -1054,7 +1054,7 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       ![Star](https://img.shields.io/github/stars/emirhannavdar/AgentMemory.svg?style=social&label=Star)
       [[code](https://github.com/emirhannavdar/AgentMemory)]
       [[pypi](https://pypi.org/project/agentmemory-local/)]
-      _Local-first MIT SQLite/FTS5 memory and MCP server for coding agents with Git file-hash validation, worktree isolation, historical risk, architecture cycle analysis, and byte-budgeted handoffs._
+      _Local-first MIT SQLite/FTS5 MCP server (PyPI 0.1.0): SHA-256 decision checks, Git-ancestry checkpoints, worktree isolation, byte-budgeted handoffs; historical risk and architecture analysis on main._
 
 </details>
 
