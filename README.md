@@ -1890,6 +1890,9 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 - **[Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/abs/2611.41408)**
     [[code](https://github.com/Shadow-Weave/PMM)]
+    [[model-9B](https://huggingface.co/Shadow-Weave/PMM-9B)]
+    [[model-4B](https://huggingface.co/Shadow-Weave/PMM-4B)]
+    [[data](https://huggingface.co/datasets/Shadow-Weave/PMM-Memory)]
 
 - **[GraphMemix: Query-Aware Evidence Forests for Long-Term Multimodal Agent Memory](https://arxiv.org/abs/2608.26983)**
     [[code](https://github.com/memorax-ai/graphmemix)]
