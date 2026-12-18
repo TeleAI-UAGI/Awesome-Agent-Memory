@@ -2247,6 +2247,9 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[Which Answers Survive a Memory Withdrawal? Exact Replay and Audit Costs for Adaptive Retrieval](https://doi.org/10.5281/zenodo.25341704)** (MemHelix)
+    [[code](https://github.com/nazeeh111/MemHelix)]
+
 - **[MemGuard: Persisting Verifier Signals for LLM-Agent Memory Governance](https://aclanthology.org/2026.emnlp-main.423/)**
     [[code](https://github.com/whyyyyy123/MemGuard)]
 
