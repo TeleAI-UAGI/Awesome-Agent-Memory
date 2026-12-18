@@ -1338,6 +1338,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[license](https://github.com/Zerokool1986/Strata-sample/blob/main/LICENSE.txt)]
    _Free sample of a commercial plain-Markdown knowledge kit for coding agents: typed entries carry status and provenance, and superseded facts stay readable._
 
+-  [Northmeadow](https://northmeadow.ai/)
+   [[paper](https://zenodo.org/records/25337321)]
+   _Northmeadow is the agent brain and the knowledge base of the company: provider-independent, with human access, securely protected._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
