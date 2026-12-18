@@ -2240,6 +2240,9 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[MemGuard: Persisting Verifier Signals for LLM-Agent Memory Governance](https://aclanthology.org/2026.emnlp-main.423/)**
+    [[code](https://github.com/whyyyyy123/MemGuard)]
+
 - **[AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher](https://arxiv.org/abs/2611.26510)**
     [[code](https://github.com/RUCAIBox/AutoMaster)]
     [[proj](https://aweai-team.github.io/AutoMaster/)]
