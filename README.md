@@ -1073,6 +1073,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/emirhannavdar/AgentMemory)]
       _Local SQLite/FTS5 MCP memory for coding agents: decisions, error fixes and checkpoints, plus Git-history preflight checks; decisions whose evidence files changed are withheld for review._
 
+167. **[Continuum](https://continuumspec.com)**
+      ![Star](https://img.shields.io/github/stars/continuum-spec/continuum.svg?style=social&label=Star)
+      [[code](https://github.com/continuum-spec/continuum)]
+      _Local SQLite FTS5 search and read-only stdio MCP server for raw agent transcripts (Claude Code, Cursor, Codex, OpenClaw); optional client-side encrypted backup._
+
 </details>
 
 ### Closed-Source
