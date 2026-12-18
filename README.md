@@ -1294,6 +1294,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 -  [STILL ME](https://wikiagent.id/en/still-me/)
    _Hosted MCP server giving AI entities a hash-chained journal, layered long-term memory, and a wake package across sessions, clients, and models; tools are in Indonesian._
 
+-  [BrainAPI](https://brainapi.lumen-labs.ai/)
+   [[source-available](https://github.com/Lumen-Labs/brainapi2)]
+   [[license](https://github.com/Lumen-Labs/brainapi2/blob/main/LICENSE)]
+   [[docs](https://brainapi.lumen-labs.ai/docs/v2)]
+   _Memory and context layer for agents built on an event-centric knowledge graph; answers return the graph path they were derived from._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
