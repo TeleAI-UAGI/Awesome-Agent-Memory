@@ -1083,6 +1083,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/notnotnoel/memorypalace-public)]
       _Local macOS memory daemon shared by AI agents over MCP; files are the source of truth and indexes can be rebuilt._
 
+
+- **[MemHelix](https://github.com/nazeeh111/MemHelix)**
+     ![Star](https://img.shields.io/github/stars/nazeeh111/MemHelix.svg?style=social&label=Star)
+     [[code](https://github.com/nazeeh111/MemHelix)]
+     _Inspectable local memory service (MIT) that migrates evidence across learned revisions while preserving user corrections and deletions._
+
 </details>
 
 ### Closed-Source
