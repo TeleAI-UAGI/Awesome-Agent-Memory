@@ -1731,6 +1731,9 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[Tested, Empty, Built Anyway: Stale Notes and Verification Instructions in LLM Agents](https://doi.org/10.5281/zenodo.25143782)**
+    [[code](https://github.com/krapcys1-maker/stale-notes-llm-agents)]
+
 - **[Compaction, Decay and Reinforcement in a Two-Tier Conversational Memory: A Paired Evaluation Against Retrieval-Augmented Generation](https://arxiv.org/abs/2611.09807)** (NMAFC)
     [[code](https://github.com/blok-hamster/nmafc)]
     [[data](https://github.com/BigBrown10/nmafc-paper)]
