@@ -1068,6 +1068,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/emirhannavdar/AgentMemory)]
       _Local SQLite/FTS5 MCP memory for coding agents: decisions, error fixes and checkpoints, plus Git-history preflight checks; decisions whose evidence files changed are withheld for review._
 
+167. **[MemoryPalace by Noel Paliath](https://noelpaliath.com/agentharness/memorypalace/)**
+      ![Star](https://img.shields.io/github/stars/notnotnoel/memorypalace-public.svg?style=social&label=Star)
+      [[code](https://github.com/notnotnoel/memorypalace-public)]
+      _Local memory shared by AI agents over MCP; files are the source of truth and indexes can be rebuilt._
+
 </details>
 
 ### Closed-Source
