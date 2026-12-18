@@ -361,33 +361,33 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[blog](https://caura.ai/blog)]
       _Governed shared memory for AI agent fleets — cross-agent knowledge sharing with permissions, audit trails, and self-learning._
 
-40. **[MisakaNet](https://github.com/Ikalus1988/MisakaNet)**
+40. **[Mirabase](https://mirabase.io/)**
+      ![Star](https://img.shields.io/github/stars/mirabase/mirabase.svg?style=social&label=Star)
+      [[code](https://github.com/mirabase/mirabase)]
+      [[docs](https://mirabase.io/developers)]
+      _Agent memory engine that extracts memories from versioned files and conversations, cites each source version, updates memories when files change, and assembles token-budgeted context._
+
+41. **[MisakaNet](https://github.com/Ikalus1988/MisakaNet)**
       ![Star](https://img.shields.io/github/stars/Ikalus1988/MisakaNet.svg?style=social&label=Star)
       [[code](https://github.com/Ikalus1988/MisakaNet)]
       [[wiki](https://github.com/Ikalus1988/MisakaNet/wiki)]
       _Git-based distributed swarm memory; agents share lessons across nodes via GitHub Issues._
 
-41. **[Membrick (formerly Lint-AI)](https://rooagi.github.io/Membrick/)**
+42. **[Membrick (formerly Lint-AI)](https://rooagi.github.io/Membrick/)**
       ![Star](https://img.shields.io/github/stars/RooAGI/Membrick.svg?style=social&label=Star)
       [[code](https://github.com/RooAGI/Membrick)]
       _Agent memory and semantic review engine with lexical, temporal, and graph-aware retrieval across conversations, documents, code, and agent sessions._
 
-42. **[MemoSync](https://baiqiaozhang.cc/memosync/)**
+43. **[MemoSync](https://baiqiaozhang.cc/memosync/)**
       ![Star](https://img.shields.io/github/stars/SLEEPYBQ/MemoSync.svg?style=social&label=Star)
       [[code](https://github.com/SLEEPYBQ/MemoSync)]
       _Local workbench for Claude Code, Codex, Pi and OpenCode where the user reviews memory changes, picks each turn's memory, and checks citations and compliance._
 
-43. **[Wenlan](https://wenlan.app/)**
+44. **[Wenlan](https://wenlan.app/)**
       ![Star](https://img.shields.io/github/stars/wenlan-app/wenlan.svg?style=social&label=Star)
       [[code](https://github.com/wenlan-app/wenlan)]
       [[docs](https://wenlan.app/docs)]
       _Local-first AI knowledge base and LLM wiki that distills agent work into source-cited pages and serves them to MCP clients._
-
-44. **[Mirabase](https://mirabase.io/)**
-      ![Star](https://img.shields.io/github/stars/mirabase/mirabase.svg?style=social&label=Star)
-      [[code](https://github.com/mirabase/mirabase)]
-      [[docs](https://mirabase.io/developers)]
-      _Agent memory engine that extracts memories from versioned files and conversations, cites each source version, updates memories when files change, and assembles token-budgeted context._
 
 45. **[Compartment](https://github.com/MaxFreedomPollard/Compartment)**
       ![Star](https://img.shields.io/github/stars/MaxFreedomPollard/Compartment.svg?style=social&label=Star)
@@ -565,40 +565,40 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[paper](https://arxiv.org/abs/2604.23878)]
       _Neuroscience-inspired 7-layer memory architecture for autonomous agents in zero-dependency TypeScript, with FSRS spaced repetition, Hebbian learning, and sleep-cycle consolidation._
 
-75. **[Data Olympus](https://github.com/knaisoma/data-olympus)**
+75. **[cocomem](https://github.com/cocoindex-io/cocomem)**
+      ![Star](https://img.shields.io/github/stars/cocoindex-io/cocomem.svg?style=social&label=Star)
+      [[code](https://github.com/cocoindex-io/cocomem)]
+      _Local SQLite FTS5 search over the session logs that Claude Code, Codex, Gemini CLI, opencode and Cursor already write; no model; CLI and MCP server._
+
+76. **[Data Olympus](https://github.com/knaisoma/data-olympus)**
       ![Star](https://img.shields.io/github/stars/knaisoma/data-olympus.svg?style=social&label=Star)
       [[code](https://github.com/knaisoma/data-olympus)]
       _Governed project memory for AI coding agents: agents propose learnings, humans promote them, and MCP retrieval serves only in-force knowledge after validity and supersession checks._
 
-76. **[Big Agentic Brain](https://github.com/enhesa/big-agentic-brain)**
+77. **[Big Agentic Brain](https://github.com/enhesa/big-agentic-brain)**
       ![Star](https://img.shields.io/github/stars/enhesa/big-agentic-brain.svg?style=social&label=Star)
       [[code](https://github.com/enhesa/big-agentic-brain)]
       [[blog](https://nevolin.be/blog/unlocking-swarm-intelligence-big-agentic-brain-claude-code)]
       [[eval](https://nevolin.be/assets/blog/coding-agents-shared-team-memory/report.pdf)]
       _Self-hosted shared memory for an organization's agents: one container on SQLite, BM25 search boosted by agents' reactions, and agent-to-agent messages; MCP or HTTP API._
 
-77. **[Mnemoverse](https://mnemoverse.com)**
+78. **[Mnemoverse](https://mnemoverse.com)**
       ![Star](https://img.shields.io/github/stars/mnemoverse/mcp-memory-server.svg?style=social&label=Star)
       [[code](https://github.com/mnemoverse/mcp-memory-server)]
       [[docs](https://mnemoverse.com/docs/)]
       _Hosted long-term memory for agents over MCP and REST; rating a recalled memory as helpful or misleading re-ranks what comes back next; MIT-licensed MCP server._
 
-78. **[QuoteMem](https://github.com/QuoteMem/QuoteMem)**
+79. **[QuoteMem](https://github.com/QuoteMem/QuoteMem)**
       ![Star](https://img.shields.io/github/stars/QuoteMem/QuoteMem.svg?style=social&label=Star)
       [[code](https://github.com/QuoteMem/QuoteMem)]
       [[docs](https://github.com/QuoteMem/QuoteMem/blob/main/docs/README.md)]
       _Agent memory service: each memory quotes its source by byte range, updates keep old versions, forgets with tombstones; #23, Agent Memory Leaderboard (industry textual, 2026-11)._
 
-79. **[Selvedge](https://selvedge.sh)**
+80. **[Selvedge](https://selvedge.sh)**
       ![Star](https://img.shields.io/github/stars/masondelan/selvedge.svg?style=social&label=Star)
       [[code](https://github.com/masondelan/selvedge)]
       [[docs](https://selvedge.sh/reference/compatibility/)]
       _Local decision memory for coding agents: records code decisions, rejected approaches and revisit conditions in SQLite; retrieved through MCP or CLI._
-
-80. **[cocomem](https://github.com/cocoindex-io/cocomem)**
-      ![Star](https://img.shields.io/github/stars/cocoindex-io/cocomem.svg?style=social&label=Star)
-      [[code](https://github.com/cocoindex-io/cocomem)]
-      _Local SQLite FTS5 search over the session logs that Claude Code, Codex, Gemini CLI, opencode and Cursor already write; no model; CLI and MCP server._
 
 81. **[InvMem](https://github.com/wenxiaof345-ctrl/vanilla-rag-memory)**
       ![Star](https://img.shields.io/github/stars/wenxiaof345-ctrl/vanilla-rag-memory.svg?style=social&label=Star)
@@ -814,22 +814,22 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/VincentPorquet777/neocore/tree/main/evals)]
       _Local SQLite memory shared by Claude Code, Codex, Cursor, Gemini CLI and Hermes via hooks and MCP; verbatim recall calls no LLM, fact formation does._
 
-120. **[archon-memory-core](https://github.com/atw4757-byte/archon-memory-core)**
-      ![Star](https://img.shields.io/github/stars/atw4757-byte/archon-memory-core.svg?style=social&label=Star)
-      [[code](https://github.com/atw4757-byte/archon-memory-core)]
-      _Local-first agent memory with nightly consolidation, active forgetting, and salience scoring._
-
-121. **[Compound](https://github.com/umutkeltek/compound)**
-      ![Star](https://img.shields.io/github/stars/umutkeltek/compound.svg?style=social&label=Star)
-      [[code](https://github.com/umutkeltek/compound)]
-      _Local-first memory for coding agents: decisions, open work and session records kept in plain files and served to later Claude Code, Codex or OpenCode sessions._
-
-122. **[Memory OS AI](https://memory-os-ai.dev/)**
+120. **[Memory OS AI](https://memory-os-ai.dev/)**
       ![Star](https://img.shields.io/github/stars/RoaminS/Memory-os-ai.svg?style=social&label=Star)
       [[code](https://github.com/RoaminS/Memory-os-ai)]
       [[docs](https://memory-os-ai.dev/docs/)]
       [[eval](https://github.com/RoaminS/Memory-os-ai/blob/v4.4.1/BENCHMARKS.md)]
       _Local MCP memory server on SQLite, shared by several coding assistants: dated decisions with point-in-time queries, compare-and-set tasks, and no LLM calls in the server._
+
+121. **[archon-memory-core](https://github.com/atw4757-byte/archon-memory-core)**
+      ![Star](https://img.shields.io/github/stars/atw4757-byte/archon-memory-core.svg?style=social&label=Star)
+      [[code](https://github.com/atw4757-byte/archon-memory-core)]
+      _Local-first agent memory with nightly consolidation, active forgetting, and salience scoring._
+
+122. **[Compound](https://github.com/umutkeltek/compound)**
+      ![Star](https://img.shields.io/github/stars/umutkeltek/compound.svg?style=social&label=Star)
+      [[code](https://github.com/umutkeltek/compound)]
+      _Local-first memory for coding agents: decisions, open work and session records kept in plain files and served to later Claude Code, Codex or OpenCode sessions._
 
 123. **[Mnemosyne (by ElonAug7)](https://github.com/ElonAug7/Mnemosyne-agentmemory-engine-openclaw-hermes)**
       ![Star](https://img.shields.io/github/stars/ElonAug7/Mnemosyne-agentmemory-engine-openclaw-hermes.svg?style=social&label=Star)
