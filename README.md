@@ -130,6 +130,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
      [[blog](https://hindsight.ai/oss/blog)]
       _Agent memory layer that learns from interaction feedback to improve recall over time._
 
+    - **[Hindsight Go port](https://github.com/nkopylov/hindsight-go-port)**
+        ![Star](https://img.shields.io/github/stars/nkopylov/hindsight-go-port.svg?style=social&label=Star)
+        [[code](https://github.com/nkopylov/hindsight-go-port)]
+        _Unofficial Go port of Hindsight 1.3.0: same HTTP API (102 of 137 routes), MCP tools and Postgres schema, in one static binary._
+
 3. **[Mem0](https://mem0.ai/)**
      ![Star](https://img.shields.io/github/stars/mem0ai/mem0.svg?style=social&label=Star)
      [[code](https://github.com/mem0ai/mem0)]
