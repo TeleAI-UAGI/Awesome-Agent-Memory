@@ -1063,6 +1063,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/augmentation-ai/augmem)]
       _Local-first Rust MCP memory engine that lets compatible AI clients share decisions and corrections from a persistent local store without generative calls for retrieval._
 
+166. **[AgentMemory](https://github.com/emirhannavdar/AgentMemory)**
+      ![Star](https://img.shields.io/github/stars/emirhannavdar/AgentMemory.svg?style=social&label=Star)
+      [[code](https://github.com/emirhannavdar/AgentMemory)]
+      _Local SQLite/FTS5 MCP memory for coding agents: decisions, error fixes and checkpoints, plus Git-history preflight checks; decisions whose evidence files changed are withheld for review._
+
 </details>
 
 ### Closed-Source
