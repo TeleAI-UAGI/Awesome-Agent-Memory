@@ -1318,6 +1318,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://brainapi.lumen-labs.ai/docs/v2)]
    _Memory and context layer for agents built on an event-centric knowledge graph; answers return the graph path they were derived from._
 
+-  [Strata Sample](https://github.com/Zerokool1986/Strata-sample)
+   [[source-available](https://github.com/Zerokool1986/Strata-sample)]
+   [[license](https://github.com/Zerokool1986/Strata-sample/blob/main/LICENSE.txt)]
+   _Free sample of a commercial plain-Markdown knowledge kit for coding agents: typed entries carry status and provenance, and superseded facts stay readable._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
