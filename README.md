@@ -1078,6 +1078,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/continuum-spec/continuum)]
       _Local SQLite FTS5 search and read-only stdio MCP server for raw agent transcripts (Claude Code, Cursor, Codex, OpenClaw); optional client-side encrypted backup._
 
+168. **[MemoryPalace by Noel Paliath](https://noelpaliath.com/agentharness/memorypalace/)**
+      ![Star](https://img.shields.io/github/stars/notnotnoel/memorypalace-public.svg?style=social&label=Star)
+      [[code](https://github.com/notnotnoel/memorypalace-public)]
+      _Local macOS memory daemon shared by AI agents over MCP; files are the source of truth and indexes can be rebuilt._
+
 </details>
 
 ### Closed-Source
