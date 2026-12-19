@@ -1348,6 +1348,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[paper](https://doi.org/10.5281/zenodo.25337321)]
    _Self-run alpha of a company knowledge base: encrypted notes edited by people and mirrored as Markdown files for local agents, with a hash-chained access log._
 
+-  [60db Smriti](https://60db.ai/memory)
+   [[docs](https://docs.60db.ai/introduction)]
+   _Persistent memory API for voice and chat agents with hybrid vector and full-text search, document extraction, collections, and LLM-ready context assembly; also exposed through the 60db MCP server._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
