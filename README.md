@@ -1094,6 +1094,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/antofallea/ChronoWeave)]
       _Vector index library whose stdio MCP server stores memories in a local write-ahead log and recalls them by hashed n-gram similarity, recency and source-group-capped corroboration._
 
+171. **[MemKernel](https://github.com/flufy3d/MemKernel)**
+      ![Star](https://img.shields.io/github/stars/flufy3d/MemKernel.svg?style=social&label=Star)
+      [[code](https://github.com/flufy3d/MemKernel)]
+      _MIT-licensed fixed-byte (128 KB default) memory kernel for LLM agents with a native C++ core, C11 ABI, and ring-based trust isolation._
+
 </details>
 
 ### Closed-Source
