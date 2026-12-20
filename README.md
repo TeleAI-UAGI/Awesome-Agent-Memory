@@ -1357,6 +1357,9 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://docs.60db.ai/features/memory)]
    _Persistent memory API for voice and chat agents with hybrid vector and full-text search, document extraction, collections, and LLM-ready context assembly; also available over MCP._
 
+-  [ReMynd](https://remyndai.com)
+   _Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
