@@ -1089,6 +1089,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/notnotnoel/memorypalace-public)]
       _Local macOS memory daemon shared by AI agents over MCP; files are the source of truth and indexes can be rebuilt._
 
+170. **[ChronoWeave](https://github.com/antofallea/ChronoWeave)**
+      ![Star](https://img.shields.io/github/stars/antofallea/ChronoWeave.svg?style=social&label=Star)
+      [[code](https://github.com/antofallea/ChronoWeave)]
+      _Vector index library whose stdio MCP server stores memories in a local write-ahead log and recalls them by hashed n-gram similarity, recency and source-group-capped corroboration._
+
 </details>
 
 ### Closed-Source
