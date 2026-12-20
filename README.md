@@ -1954,6 +1954,9 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[EviLoom: Query-Time Evidence Weaving from Multimodal Memory](https://arxiv.org/abs/2612.26268)**
+    [[code](https://github.com/Danielxu0208/EviLoom)]
+
 - **[Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/abs/2611.41408)**
     [[code](https://github.com/Shadow-Weave/PMM)]
     [[model](https://huggingface.co/collections/Shadow-Weave/programmatic-multimodal-memory-pmm-6b1b97eac0b5937d8f646847)]
