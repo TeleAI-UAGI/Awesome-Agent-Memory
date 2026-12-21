@@ -208,10 +208,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[blog](https://memu.pro/blog)]
       _Memory layer for 24/7 proactive agents._
 
-13. **[EverOS (part of EverMind)](https://evermind-ai.com/)**
+13. **[EverOS (part of EverMind)](https://evermind.ai/everos)**
       ![Star](https://img.shields.io/github/stars/EverMind-AI/EverOS.svg?style=social&label=Star)
       [[code](https://github.com/EverMind-AI/EverOS)]
-      [[blog](https://evermind-ai.com/blog/)]
+      [[blog](https://evermind.ai/blogs)]
       _Toolkit for building, evaluating, and integrating long-term memory in self-evolving agents._
 
 14. **[MemOS (by MemTensor)](https://memos.openmem.net/)**
