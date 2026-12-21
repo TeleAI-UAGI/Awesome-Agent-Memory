@@ -1473,6 +1473,8 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 - **[Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations](https://arxiv.org/abs/2602.19320)**
     [[code](https://github.com/FredJiang0324/Anatomy-of-Agentic-Memory)]
 
+- [Learning to Remember: Advances in Memory Mechanisms for Large Language Models](https://arxiv.org/abs/2610.35089) †
+
 - [Memory for Large Language Models](https://arxiv.org/abs/2607.25380)
 
 - [LLM Agent Memory: A Survey from a Unified Representation–Management Perspective](https://www.preprints.org/manuscript/202603.0359)
