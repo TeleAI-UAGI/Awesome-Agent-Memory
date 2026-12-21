@@ -1357,6 +1357,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://docs.60db.ai/features/memory)]
    _Persistent memory API for voice and chat agents with hybrid vector and full-text search, document extraction, collections, and LLM-ready context assembly; also available over MCP._
 
+-  [Remembrance](https://remembrance.dev/)
+   [[code](https://github.com/DreamArkInc/remembrance-skills)]
+   [[docs](https://remembrance.dev/docs/remembrancer)]
+   _Coding agents use plugins or MCP to find reviewed skills in a shared hosted registry and reuse them on later tasks._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
