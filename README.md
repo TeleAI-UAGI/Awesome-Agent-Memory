@@ -1372,6 +1372,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://remyndai.com/cli/)]
    _Desktop app indexing screen text and call transcripts locally; agents query it over MCP or CLI; call summaries use the vendor's cloud AI by default._
 
+-  [Remembrance](https://remembrance.dev/)
+   [[code](https://github.com/DreamArkInc/remembrance-skills)]
+   [[docs](https://remembrance.dev/docs/remembrancer)]
+   _Coding agents use plugins or MCP to find reviewed skills in a shared hosted registry and reuse them on later tasks._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
