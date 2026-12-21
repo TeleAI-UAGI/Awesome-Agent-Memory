@@ -1376,7 +1376,7 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 
 -  [ReMynd](https://remyndai.com)
    [[docs](https://remyndai.com/cli/)]
-   _Desktop app indexing screen text and call transcripts locally; agents query it over MCP or CLI; call summaries use the vendor's cloud AI by default._
+   _Desktop app indexing screen text and call transcripts locally; agents query it over MCP or CLI; some features send text to the vendor's cloud AI._
 
 -  [Remembrance](https://remembrance.dev/)
    [[code](https://github.com/DreamArkInc/remembrance-skills)]
