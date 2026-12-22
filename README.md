@@ -2632,6 +2632,8 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- [Agent Memory Is Not Memory: What MCP Resources Actually Do](https://alexi.sh/ai/agent-memory-mcp-resources-2026)
+
 - [The Bitter Lesson for Agent Memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
 
 - [One Brain, Many Agents: A Reviewed Memory Shared by Claude Code and Codex](https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html)
