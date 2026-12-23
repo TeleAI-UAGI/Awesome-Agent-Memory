@@ -1129,6 +1129,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/antofallea/ChronoWeave)]
       _Vector index library whose stdio MCP server stores memories in a local write-ahead log and recalls them by hashed n-gram similarity, recency and source-group-capped corroboration._
 
+177. **[mempher](https://github.com/gojargo/mempher)**
+      ![Star](https://img.shields.io/github/stars/gojargo/mempher.svg?style=social&label=Star)
+      [[code](https://github.com/gojargo/mempher)]
+      [[eval](https://github.com/gojargo/mempher/blob/main/docs/benchmarks.md)]
+      _Go library storing agent memory in one PostgreSQL database with pgvector: append-only message log, hybrid recall, model-extracted facts with validity windows._
+
 </details>
 
 ### Closed-Source
