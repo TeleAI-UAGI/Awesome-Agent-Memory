@@ -1407,6 +1407,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://remembrance.dev/docs/remembrancer)]
    _Coding agents use plugins or MCP to find reviewed skills in a shared hosted registry and reuse them on later tasks._
 
+-  [LUCI](https://luci.memories.ai/)
+   [[code](https://github.com/Memories-ai-labs/Luci-skills)]
+   [[docs](https://luci.memories.ai/docs/mcp)]
+   _Desktop app (macOS, Windows) that stores screen and meeting history locally; Claude Code, Codex and Cursor query it through skills, a CLI or MCP._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
