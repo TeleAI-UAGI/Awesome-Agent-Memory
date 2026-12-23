@@ -2299,6 +2299,10 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706)**
+    [[code](https://github.com/Litong-Liu/MemRSI)]
+    [[proj](https://litong-liu.github.io/MemRSI/)]
+
 - **[Which Answers Survive a Memory Withdrawal? Exact Replay and Audit Costs for Adaptive Retrieval](https://doi.org/10.5281/zenodo.25341704)** (MemHelix)
     [[code](https://github.com/nazeeh111/MemHelix)]
 
