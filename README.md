@@ -1525,6 +1525,9 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- **[MemCtrl: Do users have control over their agent's memory?](https://arxiv.org/abs/2612.16892)**
+    [[code](https://github.com/ethz-spylab/memctrl)]
+
 - **[Memory Tax: Dissecting the Net Value of Agent Memory](https://arxiv.org/abs/2610.34073)**
     [[code](https://github.com/hexuan21/MemoryTax)]
     [[data](https://huggingface.co/datasets/hexuan21/MemoryTax-Res)]
