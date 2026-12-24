@@ -1471,6 +1471,10 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 -  claude-memory-tidy ❄️ Inactive (repository removed; `github.com/tonydzi/claude-memory-tidy` returns 404; last checked 2026-12)
    _Maintenance layer for always-loaded agent memory files: deterministic budget guard, orphan-note coverage, and verbatim folding into warm sub-indexes, guarding against silent truncation._
 
+-  agent-memory-bench ❄️ Inactive (repository removed; `github.com/GiulioDER/agent-memory-bench` and its project site return 404; last checked 2026-12)
+   [[data](https://huggingface.co/datasets/Gde05/agent-memory-bench-corpus)]
+   _Preregistered harness scoring memory layers for coding agents by executing task checkers rather than judging text; the author's own RE-call is among the arms._
+
 ---
 
 ## 📖 Tutorials
@@ -1803,11 +1807,6 @@ _Projects that are inactive or whose claims have been disputed by third parties.
     [[proj](https://agi-eval-official.github.io/amemgym/)]
 
 - [StreamMemBench: Streaming Evaluation of Agent Memory for Future-Oriented Assistance](https://arxiv.org/abs/2606.14571)
-
-- **[agent-memory-bench](https://giulioder.github.io/agent-memory-bench/)**
-    [[code](https://github.com/GiulioDER/agent-memory-bench)]
-    [[data](https://huggingface.co/datasets/Gde05/agent-memory-bench-corpus)]
-    _Preregistered harness scoring memory layers for coding agents by executing task checkers rather than judging text; the author's own RE-call is among the arms._
 
 #### 🗓️ 2025
 
