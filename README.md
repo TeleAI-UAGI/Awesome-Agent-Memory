@@ -1417,6 +1417,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://luci.memories.ai/docs/mcp)]
    _Desktop app (macOS, Windows) that stores screen and meeting history locally; Claude Code, Codex and Cursor query it through skills, a CLI or MCP._
 
+-  [HivemindOS Memory](https://hivemindos.app/superagent-api/docs/memory)
+   [[docs](https://hivemindos.app/superagent-api/docs/memory)]
+   [[eval](https://hivemindos.app/superagent-api/docs/benchmarks)]
+   _Hosted agent memory over MCP and REST: typed memories with history, keyword and semantic recall, cited answers, and one-call erase per end user._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
