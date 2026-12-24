@@ -1407,6 +1407,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://remembrance.dev/docs/remembrancer)]
    _Coding agents use plugins or MCP to find reviewed skills in a shared hosted registry and reuse them on later tasks._
 
+-  [HivemindOS Memory](https://hivemindos.app/superagent-api/docs/memory)
+   [[docs](https://hivemindos.app/superagent-api/docs/memory)]
+   [[eval](https://hivemindos.app/superagent-api/docs/benchmarks)]
+   _Hosted agent memory over MCP and REST: typed memories with history, keyword and semantic recall, cited answers, and one-call erase per end user._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
