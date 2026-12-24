@@ -1428,6 +1428,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[eval](https://hivemindos.app/superagent-api/docs/benchmarks)]
    _Hosted agent memory over MCP and REST: typed memories with history, keyword and semantic recall, cited answers, and one-call erase per end user._
 
+-  [RAMen](https://getramenai.com)
+   [[partial-code](https://github.com/MatthewLeibel/ramen-mcp)]
+   [[docs](https://getramenai.com/how-it-works.html)]
+   _Hosted memory shared by ChatGPT, Claude, Gemini and other MCP clients; notes keep the user's own words and date; long chats are saved and resumed._
+
 ### Archive
 
 <details>
