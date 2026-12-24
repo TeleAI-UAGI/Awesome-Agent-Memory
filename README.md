@@ -37,7 +37,7 @@
   - **Bold** marks resources with reproducible code publicly available.
   - Descriptions are factual, not promotional (see the [contributing guide](CONTRIBUTING.md)).
   - This list is maintained by [Bloo-Mind AI](https://www.bloo-mind.ai/) and the Ubiquitous AGI team at TeleAI. Entries affiliated with the maintainers are marked with † and follow the same ranking, format, and style rules as every other entry. One convention applies to all entries regardless of affiliation: an API-compatible drop-in replacement for a listed product is nested under that product as an unranked sub-item rather than given its own star-ranked position.
-  - Projects that are inactive, archived, or whose claims are disputed move to the [Archival](#archival) subsection with a neutral status label, links to the evidence, and the date the status was last checked.
+  - Projects that are inactive, archived, or whose claims are disputed move to the [Archive](#archive) subsection with a neutral status label, links to the evidence, and the date the status was last checked.
 
 </details>
 
@@ -1428,11 +1428,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[eval](https://hivemindos.app/superagent-api/docs/benchmarks)]
    _Hosted agent memory over MCP and REST: typed memories with history, keyword and semantic recall, cited answers, and one-call erase per end user._
 
-### Archival
+### Archive
 
 <details>
 
-  <summary>🗄️ <b>Archival projects</b> — inactive, or with claims disputed by third parties; each entry gives its status and when it was last checked (click to expand)</summary>
+  <summary>🗄️ <b>Archived projects</b> — inactive, or with claims disputed by third parties; each entry gives its status and when it was last checked (click to expand)</summary>
 
 -  [MemPalace](https://github.com/MemPalace/mempalace) ⚠️ Disputed (third-party critiques challenge the project's core claims; last checked 2026-07)
    [[code](https://github.com/MemPalace/mempalace)]

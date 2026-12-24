@@ -88,7 +88,7 @@ def fetch_stars(repo, token):
             f"Could not fetch {repo}: {e}\n"
             "Sorting needs a star count for every entry — a missing one would sink the\n"
             "entry to the bottom. Fix the repo path, or move a dead project to the\n"
-            "Archival section, then re-run."
+            "Archive section, then re-run."
         )
 
 
