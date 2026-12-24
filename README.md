@@ -2653,6 +2653,8 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 #### 🗓️ 2026
 
+- [Agent Memory Over MCP: Resources vs Tools, Who Decides What Is Remembered](https://alexi.sh/ai/agent-memory-mcp-resources-2026)
+
 - [How useful is Holographic Memory in Hermes?](https://notesfromtheloop.com/blog/how-useful-is-holographic-memory-in-hermes/)
 
 - [The Bitter Lesson for Agent Memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
