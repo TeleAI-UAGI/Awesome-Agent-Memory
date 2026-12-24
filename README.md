@@ -1430,7 +1430,9 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 
 ### Archival
 
-_Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
+<details>
+
+  <summary>🗄️ <b>Archival projects</b> — inactive, or with claims disputed by third parties; each entry gives its status and when it was last checked (click to expand)</summary>
 
 -  [MemPalace](https://github.com/MemPalace/mempalace) ⚠️ Disputed (third-party critiques challenge the project's core claims; last checked 2026-07)
    [[code](https://github.com/MemPalace/mempalace)]
@@ -1474,6 +1476,8 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 -  agent-memory-bench ❄️ Inactive (repository removed; `github.com/GiulioDER/agent-memory-bench` and its project site return 404; last checked 2026-12)
    [[data](https://huggingface.co/datasets/Gde05/agent-memory-bench-corpus)]
    _Preregistered harness scoring memory layers for coding agents by executing task checkers rather than judging text; the author's own RE-call is among the arms._
+
+</details>
 
 ---
 
