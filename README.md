@@ -1397,6 +1397,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://remembrance.dev/docs/remembrancer)]
    _Coding agents use plugins or MCP to find reviewed skills in a shared hosted registry and reuse them on later tasks._
 
+-  [Aethmere Agent Client](https://aethmere.com/en/)
+   [[source-available](https://github.com/kzkz137806/aethmere)]
+   [[license](https://github.com/kzkz137806/aethmere/blob/main/LICENSE.txt)]
+   _Local project context and search over past Claude Code and Codex sessions, served to both over MCP; each read needs an online account check._
+
 ### Archival
 
 _Projects that are inactive or whose claims have been disputed by third parties. Status labels link to the evidence and note when the status was last checked._
@@ -1860,6 +1865,8 @@ _Projects that are inactive or whose claims have been disputed by third parties.
 
 - **[Beyond Similarity Search: Tenure and the Case for Structured Belief State in LLM Memory](https://arxiv.org/abs/2605.11325)**
     [[code](https://github.com/tenurehq/tenure)]
+
+- [Governed Persistent Memory: Source-Bound State Semantics and Fail-Closed Release for Long-Horizon Agents](https://arxiv.org/abs/2608.12476) (GPM)
 
 - [Self-Correcting Long-Horizon Search Agents via Tree-Structured Memory](https://arxiv.org/abs/2608.10676) (ReTree)
 
