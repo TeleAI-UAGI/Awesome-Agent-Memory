@@ -1428,6 +1428,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[eval](https://hivemindos.app/superagent-api/docs/benchmarks)]
    _Hosted agent memory over MCP and REST: typed memories with history, keyword and semantic recall, cited answers, and one-call erase per end user._
 
+-  [Kanban Pro](https://goodguyapps.com/)
+   [[docs](https://goodguyapps.com/guides/agent-memory-layer/)]
+   _Local-first Markdown project manager whose ticket files, handoff notes and optional evidence-checked facts persist between coding-agent sessions; agents read and write via CLI or MCP._
+
 ### Archive
 
 <details>
