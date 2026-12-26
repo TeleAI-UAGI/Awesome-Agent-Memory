@@ -1141,6 +1141,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/gojargo/mempher/blob/main/docs/benchmarks.md)]
       _Go library storing agent memory in one PostgreSQL database with pgvector: append-only message log, hybrid recall, model-extracted facts with validity windows._
 
+179. **[AI Dev Workspace (ws)](https://github.com/Alenroyfeild/ai-dev-workspace)**
+      ![Star](https://img.shields.io/github/stars/Alenroyfeild/ai-dev-workspace.svg?style=social&label=Star)
+      [[code](https://github.com/Alenroyfeild/ai-dev-workspace)]
+      [[eval](https://github.com/Alenroyfeild/ai-dev-workspace/blob/main/docs/MEASUREMENTS.md)]
+      _Per-Git-branch Markdown memory for Claude Code and Codex: decisions, next step, rejected approaches, and whether the last recorded test still matches the code._
+
 </details>
 
 ### Closed-Source
