@@ -1428,6 +1428,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[eval](https://hivemindos.app/superagent-api/docs/benchmarks)]
    _Hosted agent memory over MCP and REST: typed memories with history, keyword and semantic recall, cited answers, and one-call erase per end user._
 
+-  [SAIHM](https://saihm.net/)
+   [[code](https://github.com/SAIHM-Admin/saihm-mcp-server-pro)]
+   [[docs](https://saihm.net/docs)]
+   _Hosted memory for AI agents; its Apache-2.0 MCP client encrypts each memory on the agent's machine; single memories can be shared, withdrawn and erased._
+
 ### Archive
 
 <details>
