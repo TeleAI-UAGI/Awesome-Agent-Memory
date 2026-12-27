@@ -1518,6 +1518,9 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 
 #### 🗓️ 2026
 
+- **[Memory in Deep Time-Series Models](https://arxiv.org/abs/2609.06006)**
+    [[code](https://github.com/DA2I2-SLM/Time-series-memory)]
+
 - **[Memory in Vision-Language Models: Taxonomy, Mechanisms, and Applications](https://www.preprints.org/manuscript/202607.1539)**
     [[code](https://github.com/Xzcv-hub/Awesome-Memory-in-VLM)]
 
