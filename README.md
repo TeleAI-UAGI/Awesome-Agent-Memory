@@ -1433,6 +1433,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://getramenai.com/how-it-works.html)]
    _Hosted memory shared by ChatGPT, Claude, Gemini and other MCP clients; notes keep the user's own words and date; long chats are saved and resumed._
 
+-  [Kanban Pro](https://goodguyapps.com/)
+   [[docs](https://goodguyapps.com/guides/agent-memory-layer/)]
+   _Local-first Markdown project manager whose ticket files, handoff notes and optional evidence-checked facts persist between coding-agent sessions; agents read and write via CLI or MCP._
+
 ### Archive
 
 <details>
