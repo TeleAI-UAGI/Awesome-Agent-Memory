@@ -1447,6 +1447,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://goodguyapps.com/guides/agent-memory-layer/)]
    _Local-first Markdown project manager whose ticket files, handoff notes and optional evidence-checked facts persist between coding-agent sessions; agents read and write via CLI or MCP._
 
+-  [SAIHM](https://saihm.net/)
+   [[code](https://github.com/SAIHM-Admin/saihm-mcp-server-pro)]
+   [[docs](https://saihm.net/docs)]
+   _Hosted memory for AI agents; its Apache-2.0 MCP client encrypts each memory on the agent's machine; single memories can be shared, withdrawn and erased._
+
 ### Archive
 
 <details>
