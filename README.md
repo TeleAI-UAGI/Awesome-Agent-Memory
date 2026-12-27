@@ -1163,6 +1163,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/Dead-ender/memlantern/blob/main/docs/RESULTS.md)]
       _Local memory server over MCP: stores, corrects and forgets facts in SQLite or Postgres, keeps replaced facts as history, recalls by meaning and words._
 
+183. **[KMP](https://underpassai.com/kmp/)**
+      ![Star](https://img.shields.io/github/stars/underpass-ai/kmp.svg?style=social&label=Star)
+      [[code](https://github.com/underpass-ai/kmp)]
+      [[eval](https://github.com/underpass-ai/kmp/blob/main/docs/development/memory-exam.md)]
+      _Local-first memory for coding agents over MCP: dated, typed relations in SQLite; answers cite stored evidence, or return UNKNOWN when nothing supports them._
+
 </details>
 
 ### Closed-Source
