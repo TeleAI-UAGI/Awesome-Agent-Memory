@@ -1157,6 +1157,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/Alenroyfeild/ai-dev-workspace/blob/main/docs/MEASUREMENTS.md)]
       _Per-Git-branch Markdown memory for Claude Code and Codex: decisions, next step, rejected approaches, and whether the last recorded test still matches the code._
 
+182. **[Memlantern](https://github.com/Dead-ender/memlantern)**
+      ![Star](https://img.shields.io/github/stars/Dead-ender/memlantern.svg?style=social&label=Star)
+      [[code](https://github.com/Dead-ender/memlantern)]
+      [[eval](https://github.com/Dead-ender/memlantern/blob/main/docs/RESULTS.md)]
+      _Local memory server over MCP: stores, corrects and forgets facts in SQLite or Postgres, keeps replaced facts as history, recalls by meaning and words._
+
 </details>
 
 ### Closed-Source
