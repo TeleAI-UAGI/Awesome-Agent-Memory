@@ -1141,6 +1141,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/gojargo/mempher/blob/main/docs/benchmarks.md)]
       _Go library storing agent memory in one PostgreSQL database with pgvector: append-only message log, hybrid recall, model-extracted facts with validity windows._
 
+179. **[Memlantern](https://github.com/Dead-ender/memlantern)**
+      ![Star](https://img.shields.io/github/stars/Dead-ender/memlantern.svg?style=social&label=Star)
+      [[code](https://github.com/Dead-ender/memlantern)]
+      [[eval](https://github.com/Dead-ender/memlantern/blob/main/docs/RESULTS.md)]
+      _Local memory server over MCP: stores, corrects and forgets facts in SQLite or Postgres, keeps replaced facts as history, recalls by meaning and words._
+
 </details>
 
 ### Closed-Source
