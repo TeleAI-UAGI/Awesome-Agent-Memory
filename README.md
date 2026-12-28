@@ -1470,6 +1470,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://saihm.net/docs)]
    _Hosted memory for AI agents; its Apache-2.0 MCP client encrypts each memory on the agent's machine; single memories can be shared, withdrawn and erased._
 
+-  [CellMath](https://cellmath.ai.studio)
+   [[docs](https://cellmath.co.kr/llms.txt)]
+   [[eval](https://github.com/ymchominzzo/cellmath-mcp/blob/main/bench/BENCHMARK_REPORT.md)]
+   _Hosted memory for coding agents over MCP: saves, searches and supersedes project notes, masking secrets and personal data; a rule-based tool screens submitted commands._
+
 ### Archive
 
 <details>
