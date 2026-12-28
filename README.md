@@ -1169,6 +1169,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/underpass-ai/kmp/blob/main/docs/development/memory-exam.md)]
       _Local-first memory for coding agents over MCP: dated, typed relations in SQLite; answers cite stored evidence, or return UNKNOWN when nothing supports them._
 
+184. **[memforge](https://github.com/OsamehCode/memforge)**
+     ![Star](https://img.shields.io/github/stars/OsamehCode/memforge.svg?style=social&label=Star)
+     [[code](https://github.com/OsamehCode/memforge)]
+     _Persistent memory layer for AI agents: local SQLite storage, TF-IDF recall ranked by relevance, importance and recency, and extractive compaction. Stdlib only, zero network._
+
 </details>
 
 ### Closed-Source
