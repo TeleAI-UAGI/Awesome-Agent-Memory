@@ -2728,6 +2728,8 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 
 #### 🗓️ 2026
 
+- [The Bitter Lesson for Agent Memory, Part 2: Generating Retrieval Algorithms at Test Time](https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time)
+
 - [Agent Memory Over MCP: Resources vs Tools, Who Decides What Is Remembered](https://alexi.sh/ai/agent-memory-mcp-resources-2026)
 
 - [How useful is Holographic Memory in Hermes?](https://notesfromtheloop.com/blog/how-useful-is-holographic-memory-in-hermes/)
