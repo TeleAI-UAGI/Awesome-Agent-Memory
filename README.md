@@ -1475,6 +1475,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[eval](https://github.com/ymchominzzo/cellmath-mcp/blob/main/bench/BENCHMARK_REPORT.md)]
    _Hosted memory for coding agents over MCP: saves, searches and supersedes project notes, masking secrets and personal data; a rule-based tool screens submitted commands._
 
+-  [Achiral](https://achiral.ai/)
+   [[docs](https://achiral.ai/docs/memory/api)]
+   [[eval](https://achiral.ai/benchmarks/memory-trustworthiness)]
+   _ACT-R-inspired multiplayer memory for AI. Scopes memories by person, team or agent, shows sources, and drops superseded facts from recall. Hosted, with REST and MCP._
+
 ### Archive
 
 <details>
