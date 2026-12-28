@@ -417,14 +417,14 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/codecoradev/uteke/blob/b76866d6c167d5c328f92c3507f9c43ba0476333/benchmarks/longmemeval/RESULTS.md)]
       _Local-first long-term memory for AI agents in Rust: hybrid vector and full-text recall, shared rooms, point-in-time recall, MCP server._
 
-49. **[Mnemory](https://github.com/fpytloun/mnemory)** ![Star](https://img.shields.io/github/stars/fpytloun/mnemory.svg?style=social&label=Star)
-      [[code](https://github.com/fpytloun/mnemory)]
-      _Multi-type agent memory (facts, preferences, episodic) with TTLs, user/agent scoping, and an MCP server._
-
-50. **[MemKernel](https://github.com/flufy3d/MemKernel)**
+49. **[MemKernel](https://github.com/flufy3d/MemKernel)**
       ![Star](https://img.shields.io/github/stars/flufy3d/MemKernel.svg?style=social&label=Star)
       [[code](https://github.com/flufy3d/MemKernel)]
       _Fixed-byte (128 KB default) memory kernel for LLM agents with a C++ core and C11 ABI; tool or assistant output cannot overwrite user-stated items._
+
+50. **[Mnemory](https://github.com/fpytloun/mnemory)** ![Star](https://img.shields.io/github/stars/fpytloun/mnemory.svg?style=social&label=Star)
+      [[code](https://github.com/fpytloun/mnemory)]
+      _Multi-type agent memory (facts, preferences, episodic) with TTLs, user/agent scoping, and an MCP server._
 
 51. **[Remnic](https://remnic.ai/)**
       ![Star](https://img.shields.io/github/stars/joshuaswarren/remnic.svg?style=social&label=Star)
@@ -450,23 +450,23 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/tinqiao-oss/engramory)]
       _General-purpose long-term memory layer for AI agents: one markdown file per memory, a size-capped pointer index read every session, and a read-only validator._
 
-55. **[Belief Context Graph](https://bigai-nlco.github.io/belief-context-graph/)**
+55. **[ZizkaDB](https://db.zizka.ai/)**
+      ![Star](https://img.shields.io/github/stars/ZIZKA-AI-SL/ZizkaDB.svg?style=social&label=Star)
+      [[code](https://github.com/ZIZKA-AI-SL/ZizkaDB)]
+      [[docs](https://github.com/ZIZKA-AI-SL/ZizkaDB/wiki)]
+      _Audit-trail database for AI agents whose logged events double as memory: hash-chained log with parent links, why-queries, point-in-time state, ranked context for prompts; MCP, SDKs._
+
+56. **[Belief Context Graph](https://bigai-nlco.github.io/belief-context-graph/)**
       ![Star](https://img.shields.io/github/stars/bigai-nlco/belief-context-graph.svg?style=social&label=Star)
       [[code](https://github.com/bigai-nlco/belief-context-graph)]
       [[docs](https://belief-context-graph.docs.buildwithfern.com/)]
       _Confidence-aware belief graph organizing long-horizon agent context into trackable, updatable belief states; includes SDK, graph-building tools, visualization UI, and agent benchmark._
 
-56. **[LMC-5](https://github.com/wuxuyun0606-collab/lmc-5)**
+57. **[LMC-5](https://github.com/wuxuyun0606-collab/lmc-5)**
       ![Star](https://img.shields.io/github/stars/wuxuyun0606-collab/lmc-5.svg?style=social&label=Star)
       [[code](https://github.com/wuxuyun0606-collab/lmc-5)]
       [[docs](https://github.com/wuxuyun0606-collab/lmc-5/blob/main/docs/README.md)]
       _Five-coordinate memory: episode timeline, typed relation graph, time-bounded facts, agent-written experiences, nightly consolidation; SQLite and PostgreSQL/pgvector; competition edition #9, Agent Memory Leaderboard (open-source textual, 2026-11)._
-
-57. **[ZizkaDB](https://db.zizka.ai/)**
-      ![Star](https://img.shields.io/github/stars/ZIZKA-AI-SL/ZizkaDB.svg?style=social&label=Star)
-      [[code](https://github.com/ZIZKA-AI-SL/ZizkaDB)]
-      [[docs](https://github.com/ZIZKA-AI-SL/ZizkaDB/wiki)]
-      _Audit-trail database for AI agents whose logged events double as memory: hash-chained log with parent links, why-queries, point-in-time state, ranked context for prompts; MCP, SDKs._
 
 58. **[Memov](https://www.memov.ai/)**
       ![Star](https://img.shields.io/github/stars/memovai/memov.svg?style=social&label=Star)
@@ -525,17 +525,17 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/jaylfc/taosmd/blob/master/docs/benchmarks.md)]
       _Local-first, offline agent memory: an append-only transcript yields a typed temporal knowledge graph with source-grounded, verifier-checked facts and hybrid retrieval, tuned for small local models._
 
-67. **[Synap](https://maximem.ai)**
-      ![Star](https://img.shields.io/github/stars/maximem-ai/maximem_synap_sdk.svg?style=social&label=Star)
-      [[code](https://github.com/maximem-ai/maximem_synap_sdk)]
-      [[docs](https://docs.maximem.ai)]
-      _Long-term memory layer that extracts facts, preferences, episodes, and temporal events from conversations; integrates with most major agent frameworks._
-
-68. **[QuoteMem](https://github.com/QuoteMem/QuoteMem)**
+67. **[QuoteMem](https://github.com/QuoteMem/QuoteMem)**
       ![Star](https://img.shields.io/github/stars/QuoteMem/QuoteMem.svg?style=social&label=Star)
       [[code](https://github.com/QuoteMem/QuoteMem)]
       [[docs](https://github.com/QuoteMem/QuoteMem/blob/main/docs/README.md)]
       _Agent memory service: each memory quotes its source by byte range, updates keep old versions, forgets with tombstones; #23, Agent Memory Leaderboard (industry textual, 2026-11)._
+
+68. **[Synap](https://maximem.ai)**
+      ![Star](https://img.shields.io/github/stars/maximem-ai/maximem_synap_sdk.svg?style=social&label=Star)
+      [[code](https://github.com/maximem-ai/maximem_synap_sdk)]
+      [[docs](https://docs.maximem.ai)]
+      _Long-term memory layer that extracts facts, preferences, episodes, and temporal events from conversations; integrates with most major agent frameworks._
 
 69. **[LWC](https://janyork.github.io/llm-wiki-cli/)**
       ![Star](https://img.shields.io/github/stars/JanYork/llm-wiki-cli.svg?style=social&label=Star)
@@ -703,28 +703,28 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[docs](https://github.com/fluxvita/saveslot/blob/main/docs/guide/README.md)]
       _Shared, persistent record store that lets AI agents read and update the same structured records across sessions, with sources and change history._
 
-99. **[VOOL Legacy (formerly VOOL)](https://github.com/Parad0x-Labs/vool-legacy)**
+99. **[Superaligned](https://superaligned.to)**
+      ![Star](https://img.shields.io/github/stars/superaligned-to/superaligned.svg?style=social&label=Star)
+      [[code](https://github.com/superaligned-to/superaligned)]
+      [[docs](https://superaligned.to/docs/mcp)]
+      _Knowledge graph memory on PostgreSQL, shared across coding agents over MCP and hooks, with BM25 and graph recall and revision history._
+
+100. **[VOOL Legacy (formerly VOOL)](https://github.com/Parad0x-Labs/vool-legacy)**
       ![Star](https://img.shields.io/github/stars/Parad0x-Labs/vool-legacy.svg?style=social&label=Star)
       [[code](https://github.com/Parad0x-Labs/vool-legacy)]
       [[eval](https://github.com/Parad0x-Labs/vool-legacy/blob/main/docs/benchmarks/v0.7-memory-locomo.md)]
       _Local-first personal agent whose cross-session memory is readable files (MEMORY.md plus an entries store), embedded on-device, with verified forgetting; cloud models optional._
 
-100. **[wallaby-memory](https://github.com/Dawncoral/wallaby-memory)**
+101. **[wallaby-memory](https://github.com/Dawncoral/wallaby-memory)**
       ![Star](https://img.shields.io/github/stars/Dawncoral/wallaby-memory.svg?style=social&label=Star)
       [[code](https://github.com/Dawncoral/wallaby-memory)]
       [[eval](https://github.com/Dawncoral/wallaby-memory/tree/main/extras/benchmarks/longmemeval)]
       _Plain-Markdown long-term memory for coding agents: decisions, work in flight and a project map, with an MCP server and governance CLI._
 
-101. **[skillmem](https://skillmem.dev)**
+102. **[skillmem](https://skillmem.dev)**
       ![Star](https://img.shields.io/github/stars/liza-studio/skillmem.svg?style=social&label=Star)
       [[code](https://github.com/liza-studio/skillmem)]
       _Skill memory for Claude Code and Codex agents: records how tasks were solved, recalls them, reinforces what works, decays the rest; SQLite + FTS5 MCP server._
-
-102. **[Superaligned](https://superaligned.to)**
-      ![Star](https://img.shields.io/github/stars/superaligned-to/superaligned.svg?style=social&label=Star)
-      [[code](https://github.com/superaligned-to/superaligned)]
-      [[docs](https://superaligned.to/docs/mcp)]
-      _Knowledge graph memory on PostgreSQL, shared across coding agents over MCP and hooks, with BM25 and graph recall and revision history._
 
 103. **[myc](https://aistastudio.github.io/myc/)**
       ![Star](https://img.shields.io/github/stars/aistastudio/myc.svg?style=social&label=Star)
@@ -862,16 +862,16 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[eval](https://github.com/RoaminS/Memory-os-ai/blob/v4.4.1/BENCHMARKS.md)]
       _Local MCP memory server on SQLite, shared by several coding assistants: dated decisions with point-in-time queries, compare-and-set tasks, and no LLM calls in the server._
 
-127. **[kgai](https://kgai.dev)**
-      ![Star](https://img.shields.io/github/stars/kgaidev/kgai.svg?style=social&label=Star)
-      [[code](https://github.com/kgaidev/kgai)]
-      _Local-first immutable knowledge graph of engineering decisions for AI coding agents; superseded decisions and rejected approaches stay queryable; embedded graph DB, opt-in team sync._
-
-128. **[Brain Memory](https://brainmemory.ai/)**
+127. **[Brain Memory](https://brainmemory.ai/)**
       ![Star](https://img.shields.io/github/stars/omelas-tech/brain.svg?style=social&label=Star)
       [[code](https://github.com/omelas-tech/brain)]
       [[eval](https://brainmemory.ai/docs/benchmarks/longmemeval/)]
       _Local Markdown memory shared across coding agents: BM25 recall without embeddings, strength decay, validity dates, provenance, and review of untrusted memories._
+
+128. **[kgai](https://kgai.dev)**
+      ![Star](https://img.shields.io/github/stars/kgaidev/kgai.svg?style=social&label=Star)
+      [[code](https://github.com/kgaidev/kgai)]
+      _Local-first immutable knowledge graph of engineering decisions for AI coding agents; superseded decisions and rejected approaches stay queryable; embedded graph DB, opt-in team sync._
 
 129. **[archon-memory-core](https://github.com/atw4757-byte/archon-memory-core)**
       ![Star](https://img.shields.io/github/stars/atw4757-byte/archon-memory-core.svg?style=social&label=Star)
