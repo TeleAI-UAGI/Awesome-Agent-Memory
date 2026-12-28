@@ -1628,6 +1628,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 
 #### 🗓️ 2026
 
+- **[Measuring Trust in Persistent AI Memory: Access, Currency, Recall, and Private Memory for Teams of People and Agents](https://arxiv.org/abs/2612.32428)**
+    (The Cognoscenti Paper)
+    [[code](https://github.com/Achiral-AI/cognoscenti)]
+    [[data](https://github.com/Achiral-AI/cognoscenti/tree/main/datasets/generated)]
+    _Scores retrieved sources, without an LLM judge, on access control, current facts, recall and private notes over synthetic streams; by Achiral, the only product tested._
+
 - **[MemCtrl: Do users have control over their agent's memory?](https://arxiv.org/abs/2612.16892)**
     [[code](https://github.com/ethz-spylab/memctrl)]
 
