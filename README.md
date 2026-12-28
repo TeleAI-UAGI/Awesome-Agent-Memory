@@ -1824,6 +1824,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 
 #### 🗓️ 2026
 
+- **[FrontierMemory](https://frontiermemory.com/)**
+    [[code](https://github.com/letta-ai/frontiermemory)]
+    [[data](https://huggingface.co/datasets/letta-ai/frontier-memory-corpus)]
+    _15 tasks testing whether memory learned from 800 agent trajectories improves later work; by Letta, whose harness is also scored. Corpus requires Hugging Face login._
+
 - **[Continual Learning Bench: Evaluating Frontier AI Systems in Real-World Stateful Environments](https://arxiv.org/abs/2606.05661)**
     [[code](https://github.com/pgasawa/continual-learning-bench)]
 
@@ -2621,6 +2626,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 - [M\*: Every Task Deserves Its Own Memory Harness](https://arxiv.org/abs/2604.11811)
 
 #### 🗓️ 2025
+
+- **[Recursive Language Models](https://arxiv.org/abs/2512.24601)**
+    [[code](https://github.com/alexzhang13/rlm)]
+    [[model](https://huggingface.co/mit-oasys/rlm-qwen3-8b-v0.1)]
 
 - **[Everything is Context: Agentic File System Abstraction for Context Engineering](https://arxiv.org/abs/2512.05470)**
     [[code](https://github.com/AIGNE-io/aigne-framework)]
