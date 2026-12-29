@@ -1548,6 +1548,7 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 #### 🗓️ 2026
 
  - **[Agent Memory Techniques](https://github.com/NirDiamant/Agent_Memory_Techniques)** (NirDiamant): 30 runnable Jupyter notebooks covering conversation buffers, vector stores, knowledge graphs, episodic and semantic memory, Mem0, MemGPT/Letta, Zep, Graphiti, and LoCoMo benchmarks
+- [Alook — Multi-Agent Workspace with Persistent Agent Memory](https://alook.ai) — Open-source (Apache-2.0) team chat platform where local coding agents (Claude Code, Codex, OpenCode) maintain persistent per-agent memory and handles across shared rooms ([GitHub](https://github.com/alookai/alook)).
      [[code](https://github.com/NirDiamant/Agent_Memory_Techniques)]
 
 - **[Choose an agent-memory architecture](https://sir-ad.github.io/awesome-memory/guide.html)** (sir-ad): Decision guide mapping four memory jobs to five architecture patterns, minimum controls, evaluation baselines, and primary research.
