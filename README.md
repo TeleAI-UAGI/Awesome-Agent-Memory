@@ -1490,6 +1490,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[eval](https://achiral.ai/benchmarks/memory-trustworthiness)]
    _ACT-R-inspired hosted memory for teams and agents over REST and MCP: scoped by person, team or agent, with sources; current facts rank above replaced ones._
 
+-  [CogmemAi](https://hifriendbot.com/developer/)
+   [[code](https://github.com/hifriendbot/cogmemai-mcp)]
+   [[docs](https://hifriendbot.com/developer/quickstart/)]
+   _Hosted memory for agents over MCP and REST; checks tool calls against saved rules before they run and reviews finished work against project intent._
+
 ### Archive
 
 <details>
