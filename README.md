@@ -256,11 +256,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/ModernRelay/omnigraph)]
       _Object-storage-native graph engine for agent memory with git-style branch/merge workflows._
 
-21. **[MIRIX](https://mirix.io/)**
+21. **[MIRIX](https://github.com/Mirix-AI/MIRIX)**
       ![Star](https://img.shields.io/github/stars/Mirix-AI/MIRIX.svg?style=social&label=Star)
       [[code](https://github.com/Mirix-AI/MIRIX)]
       [[paper](https://arxiv.org/abs/2507.07957)]
-      [[blog](https://mirix.io/#/blog)]
+      [[docs](https://docs.mirix.io/)]
       _Multi-agent personal assistant that captures on-screen activity and consolidates it into structured memory._
 
 22. **[PowerContext (formerly PowerMem)](https://powercontext.oceanbase.io/)**
@@ -1546,7 +1546,7 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[critique1](https://www.youtube.com/watch?v=WlxNNvDHJkE), [critique2](https://penfieldlabs.substack.com/p/milla-jovovich-just-released-an-ai)]
    _Developed by actress [Milla Jovovich](https://en.wikipedia.org/wiki/Milla_Jovovich) and her friends_
 
--  [Memvid](https://www.memvid.com/) ⚠️ Disputed (technical critique raised in GitHub issues, since deleted but archived; last checked 2026-07)
+-  [Memvid](https://github.com/memvid/memvid) ⚠️ Disputed (technical critique raised in GitHub issues, since deleted but archived; last checked 2026-07)
    [[code](https://github.com/memvid/memvid)]
    [[critique (archived)](https://web.archive.org/web/20250807093442/https://github.com/Olow304/memvid/issues/49)]
 
