@@ -1803,6 +1803,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 
 #### 🗓️ 2026
 
+- **[TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286)**
+    (The TickCUA Boards Paper)
+    [[code](https://huggingface.co/sungguk/TickCUA-0.2M)]
+    [[data](https://huggingface.co/datasets/sungguk/TickCUA-Boards)]
+    _TickCUA Boards tests short-term visual memory by reversing alert order while keeping the final screen identical. Each order requires a different click._
+
 - **[VideoMemBench: How Well Do MLLMs Remember in Video Conversations?](https://arxiv.org/abs/2610.40131)**
     [[code](https://github.com/Oliiveralien/VideoMemBench)]
     [[data](https://huggingface.co/datasets/VideoMemBench/data)]
