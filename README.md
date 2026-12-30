@@ -1507,6 +1507,12 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://hifriendbot.com/developer/quickstart/)]
    _Hosted memory over MCP and REST; hooks check shell commands against saved rules before they run, and finished work is reviewed against project intent._
 
+-  [Basira Memory](https://basira.sawm.io/)
+   [[code](https://github.com/SAWM-io/liquid-memory)]
+   [[docs](https://basira.sawm.io/documentation?lang=en)]
+   [[eval](https://basira.sawm.io/documentation?lang=en#benchmarks)]
+   _Hosted long-term memory for agents over REST and MCP: per-entity access rights, recall as of a past date, sourced corrections with history, erasure receipts._
+
 ### Archive
 
 <details>
