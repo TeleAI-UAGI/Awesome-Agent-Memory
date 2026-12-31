@@ -1213,6 +1213,11 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
       [[code](https://github.com/OsamehCode/memforge)]
       _Python library and CLI for agent memory: local SQLite storage, TF-IDF recall ranked by relevance, importance and recency, extractive compaction. Stdlib only, zero network._
 
+192. **[Eara](https://eara.meoumi.dev)**
+      ![Star](https://img.shields.io/github/stars/Meriem-BM/eara.svg?style=social&label=Star)
+      [[code](https://github.com/Meriem-BM/eara)]
+      _Self-hosted team memory from meetings, chat and email: quoted decisions and promises, dated versions, and per-person access enforced by Postgres row-level security._
+
 </details>
 
 ### Closed-Source
