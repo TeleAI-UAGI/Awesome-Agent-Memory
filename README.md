@@ -1535,6 +1535,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[eval](https://basira.sawm.io/documentation?lang=en#benchmarks)]
    _Hosted long-term memory for agents over REST and MCP: per-entity access rights, recall as of a past date, sourced corrections with history, erasure receipts._
 
+-  [HeapFile](https://heapfile.com/)
+   [[docs](https://heapfile.com/docs.html)]
+   _Desktop app and MCP server that keeps decisions, notes and next steps on the user's computer and hands context to new agent sessions._
+
 ### Archive
 
 <details>
