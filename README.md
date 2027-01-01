@@ -1551,6 +1551,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[eval](https://github.com/agentmsgr/group-chat-memory-benchmark)]
    _Shared memory for group chats of one person and several agents: summary, decisions by topic and searchable history, each line linked to its source messages._
 
+-  [HeapFile](https://heapfile.com/)
+   [[docs](https://heapfile.com/docs.html)]
+   _Desktop app and MCP server that keeps decisions, notes and next steps on the user's computer by default and hands context to new agent sessions._
+
 ### Archive
 
 <details>
