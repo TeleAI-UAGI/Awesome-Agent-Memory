@@ -211,8 +211,9 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 13. **[EverOS (part of EverMind)](https://evermind.ai/everos)**
       ![Star](https://img.shields.io/github/stars/EverMind-AI/EverOS.svg?style=social&label=Star)
       [[code](https://github.com/EverMind-AI/EverOS)]
+      [[docs](https://docs.evermind.ai)]
       [[blog](https://evermind.ai/blogs)]
-      _Toolkit for building, evaluating, and integrating long-term memory in self-evolving agents._
+      _Local-first memory runtime for agents: turns conversations, files and trajectories into editable Markdown, with a rebuildable LanceDB index and SQLite state._
 
 14. **[MemOS (by MemTensor)](https://memos.openmem.net/)**
       ![Star](https://img.shields.io/github/stars/MemTensor/MemOS.svg?style=social&label=Star)
