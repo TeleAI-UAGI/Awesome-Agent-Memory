@@ -1555,6 +1555,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[docs](https://heapfile.com/docs.html)]
    _Desktop app and MCP server that keeps decisions, notes and next steps on the user's computer by default and hands context to new agent sessions._
 
+-  [Cobrain](https://cobrain.space)
+   [[docs](https://cobrain.space/guides)]
+   _Hosted Markdown memory over MCP, shared by Claude, ChatGPT and other clients; per-folder sharing with read or write access, version history and file export._
+
 ### Archive
 
 <details>
