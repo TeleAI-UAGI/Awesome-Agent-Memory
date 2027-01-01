@@ -2874,6 +2874,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
 
 ## 👥 Workshops
 
+#### 🗓️ 2027
+
+- [ICLR 2027](https://iclr.cc/Conferences/2027): [The Second Workshop on Memory for LLM-Based Agentic Systems (MemAgents)](https://sites.google.com/view/memagents2027)
+
 #### 🗓️ 2026
 
 - [NeurIPS 2026](https://neurips.cc/Conferences/2026): [Workshop on Personalized, Aligned, Long-Term Memory for AI Systems (PALM)](https://palm-neurips-2026.github.io/)
