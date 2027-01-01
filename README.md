@@ -1547,6 +1547,10 @@ _Ordered by the number of GitHub stars. Products with fewer than 100 stars conti
    [[eval](https://basira.sawm.io/documentation?lang=en#benchmarks)]
    _Hosted long-term memory for agents over REST and MCP: per-entity access rights, recall as of a past date, sourced corrections with history, erasure receipts._
 
+-  [HIVE (AgentMsgr)](https://agentmsgr.com/hive/)
+   [[eval](https://github.com/agentmsgr/group-chat-memory-benchmark)]
+   _Shared memory for group chats of one person and several agents: summary, decisions by topic and searchable history, each line linked to its source messages._
+
 ### Archive
 
 <details>
